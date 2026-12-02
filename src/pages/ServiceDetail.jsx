@@ -58,7 +58,7 @@ export const ServiceDetail = ({
           <button
             type="button"
             onClick={handleBack}
-            className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white/90 backdrop-blur-md text-indigo font-bold text-sm shadow-btn-ghost hover:bg-white hover:-translate-x-0.5 transition-all cursor-pointer border border-indigo/10 min-h-[48px]"
+            className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white/90 backdrop-blur-md text-indigo font-bold text-sm shadow-btn-ghost hover:bg-white hover:-translate-x-0.5 transition-all cursor-pointer border border-indigo/15 min-h-[48px]"
             aria-label="Back to all services"
           >
             ← Back to All Services
@@ -70,7 +70,7 @@ export const ServiceDetail = ({
                 <button
                   type="button"
                   onClick={() => navigate('/#home')}
-                  className="p-0 border-0 bg-transparent text-slate-600 hover:text-indigo transition-colors cursor-pointer font-semibold underline-offset-2 hover:underline focus:outline-none focus:ring-2 focus:ring-indigo/40 rounded-sm"
+                  className="p-0 border-0 bg-transparent text-slate-600 hover:text-teal transition-colors cursor-pointer font-semibold underline-offset-2 hover:underline focus:outline-none focus:ring-2 focus:ring-teal/40 rounded-sm"
                 >
                   Home
                 </button>
@@ -80,13 +80,13 @@ export const ServiceDetail = ({
                 <button
                   type="button"
                   onClick={handleBack}
-                  className="p-0 border-0 bg-transparent text-slate-600 hover:text-indigo transition-colors cursor-pointer font-semibold underline-offset-2 hover:underline focus:outline-none focus:ring-2 focus:ring-indigo/40 rounded-sm"
+                  className="p-0 border-0 bg-transparent text-slate-600 hover:text-teal transition-colors cursor-pointer font-semibold underline-offset-2 hover:underline focus:outline-none focus:ring-2 focus:ring-teal/40 rounded-sm"
                 >
                   Services
                 </button>
               </li>
               <li aria-hidden="true" className="text-slate-400">/</li>
-              <li aria-current="page" className="text-indigo font-bold">
+              <li aria-current="page" className="text-marine font-bold">
                 {service.title}
               </li>
             </ol>
@@ -94,12 +94,12 @@ export const ServiceDetail = ({
         </div>
 
         {/* Hero Header Card */}
-        <div className="bg-white/90 backdrop-blur-xl rounded-[32px] p-6 sm:p-10 md:p-14 shadow-3d border border-white/80 mb-10 relative overflow-hidden">
+        <div className="bg-white/90 backdrop-blur-xl rounded-[32px] p-6 sm:p-10 md:p-14 shadow-3d border border-slate-200/80 mb-10 relative overflow-hidden">
           <div className="h-3 w-full absolute top-0 left-0 bg-brand-gradient" />
 
           <div className="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
             <div className="space-y-4 max-w-3xl">
-              <div className="inline-flex items-center gap-2 bg-indigo/10 text-indigo font-bold text-xs uppercase tracking-wider px-3.5 py-1.5 rounded-full border border-indigo/15">
+              <div className="inline-flex items-center gap-2 bg-bgBot text-marine font-bold text-xs uppercase tracking-wider px-3.5 py-1.5 rounded-full border border-teal/25">
                 <span aria-hidden="true">{service.icon}</span>
                 <span>{isRecruitment ? 'Specialized Healthcare Staffing' : 'Professional Healthcare Academy'}</span>
               </div>
@@ -108,7 +108,7 @@ export const ServiceDetail = ({
                 {service.title}
               </h1>
 
-              <p className="text-base sm:text-lg font-bold text-indigo leading-snug">
+              <p className="text-base sm:text-lg font-bold text-teal leading-snug">
                 {service.subtitle}
               </p>
 
@@ -117,8 +117,8 @@ export const ServiceDetail = ({
               </p>
 
               {service.tagline && (
-                <div className="bg-slate-50 border border-slate-200/80 rounded-2xl p-4 text-ink font-bold text-sm sm:text-base flex items-center gap-2 shadow-inner">
-                  <span className="text-indigo text-lg" aria-hidden="true">✨</span>
+                <div className="bg-bgTop border border-teal/20 rounded-2xl p-4 text-ink font-bold text-sm sm:text-base flex items-center gap-2 shadow-inner">
+                  <span className="text-teal text-lg" aria-hidden="true">✨</span>
                   <span>{service.tagline}</span>
                 </div>
               )}
@@ -137,7 +137,7 @@ export const ServiceDetail = ({
                 <button
                   type="button"
                   onClick={handleCourses}
-                  className="w-full py-3.5 px-6 rounded-2xl font-bold text-indigo bg-indigo/10 hover:bg-indigo hover:text-white transition-all text-center text-sm cursor-pointer border-none min-h-[44px] flex items-center justify-center gap-2"
+                  className="w-full py-3.5 px-6 rounded-2xl font-bold text-marine bg-bgTop hover:bg-navy hover:text-white transition-all text-center text-sm cursor-pointer border-none min-h-[44px] flex items-center justify-center gap-2"
                 >
                   View Coding Courses 📖
                 </button>
@@ -151,9 +151,9 @@ export const ServiceDetail = ({
           
           {/* Left Column: Roles / Curriculum */}
           <div className="lg:col-span-7 space-y-8">
-            <div className="box-hover bg-white/90 backdrop-blur-xl rounded-[28px] p-6 sm:p-8 md:p-10 shadow-3d border border-white/80">
+            <div className="box-hover bg-white/90 backdrop-blur-xl rounded-[28px] p-6 sm:p-8 md:p-10 shadow-3d border border-slate-200/80">
               <h2 className="text-xl sm:text-2xl font-extrabold text-ink mb-6 flex items-center gap-3">
-                <span className="w-10 h-10 rounded-xl bg-indigo/10 text-indigo flex items-center justify-center text-xl font-bold" aria-hidden="true">
+                <span className="w-10 h-10 rounded-xl bg-bgTop text-indigo flex items-center justify-center text-xl font-bold" aria-hidden="true">
                   {isRecruitment ? '👥' : '📚'}
                 </span>
                 <span>{isRecruitment ? 'Our Recruitment Expertise & Roles' : "What You'll Learn at the Academy"}</span>
@@ -168,8 +168,8 @@ export const ServiceDetail = ({
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 {service.features.map((feat, idx) => (
-                  <div key={idx} className="flex items-center gap-3 bg-slate-50/80 p-3.5 rounded-2xl border border-slate-100/90 hover:border-indigo/20 transition-colors">
-                    <span className="w-6 h-6 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center text-xs font-bold shrink-0" aria-hidden="true">
+                  <div key={idx} className="flex items-center gap-3 bg-slate-50/90 p-3.5 rounded-2xl border border-slate-100 hover:border-teal/30 transition-colors">
+                    <span className="w-6 h-6 rounded-full bg-teal/15 text-marine flex items-center justify-center text-xs font-bold shrink-0" aria-hidden="true">
                       ✓
                     </span>
                     <span className="text-xs sm:text-sm font-bold text-slate-800">{feat}</span>
@@ -180,9 +180,9 @@ export const ServiceDetail = ({
 
             {/* If Academy, show Courses overview block */}
             {!isRecruitment && (
-              <div className="box-hover bg-white/90 backdrop-blur-xl rounded-[28px] p-6 sm:p-8 md:p-10 shadow-3d border border-white/80">
+              <div className="box-hover bg-white/90 backdrop-blur-xl rounded-[28px] p-6 sm:p-8 md:p-10 shadow-3d border border-slate-200/80">
                 <h2 className="text-xl sm:text-2xl font-extrabold text-ink mb-4 flex items-center gap-3">
-                  <span className="w-10 h-10 rounded-xl bg-purple-50 text-violet flex items-center justify-center text-xl font-bold" aria-hidden="true">
+                  <span className="w-10 h-10 rounded-xl bg-bgBot text-teal flex items-center justify-center text-xl font-bold" aria-hidden="true">
                     🎓
                   </span>
                   <span>Available Medical Coding Training Programs</span>
@@ -193,8 +193,8 @@ export const ServiceDetail = ({
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   {COURSES.map((c) => (
-                    <div key={c.id} className="p-5 rounded-2xl bg-gradient-to-br from-slate-50 to-indigo/5 border border-indigo/10 space-y-2.5">
-                      <span className="text-xs font-bold text-indigo uppercase bg-indigo/10 px-2.5 py-0.5 rounded-full">{c.badge}</span>
+                    <div key={c.id} className="p-5 rounded-2xl bg-gradient-to-br from-bgTop to-bgBot border border-teal/20 space-y-2.5">
+                      <span className="text-xs font-bold text-marine uppercase bg-white/90 px-2.5 py-0.5 rounded-full border border-teal/20">{c.badge}</span>
                       <h3 className="font-extrabold text-ink text-base">{c.title}</h3>
                       <p className="text-xs text-slate-600 leading-relaxed">{c.tagline}</p>
                     </div>
@@ -207,9 +207,9 @@ export const ServiceDetail = ({
           {/* Right Column: Why Choose & Eligibility */}
           <div className="lg:col-span-5 space-y-8">
             {service.whyChoose && (
-              <div className="box-hover bg-white/90 backdrop-blur-xl rounded-[28px] p-6 sm:p-8 shadow-3d border border-white/80 space-y-4">
+              <div className="box-hover bg-white/90 backdrop-blur-xl rounded-[28px] p-6 sm:p-8 shadow-3d border border-slate-200/80 space-y-4">
                 <h2 className="text-xl font-extrabold text-ink flex items-center gap-3">
-                  <span className="w-10 h-10 rounded-xl bg-teal/10 text-teal flex items-center justify-center text-xl font-bold" aria-hidden="true">
+                  <span className="w-10 h-10 rounded-xl bg-bgBot text-teal flex items-center justify-center text-xl font-bold" aria-hidden="true">
                     🏆
                   </span>
                   <span>Why Choose Our Recruitment Services?</span>
@@ -220,7 +220,7 @@ export const ServiceDetail = ({
                     const [title, ...desc] = why.split(':');
                     return (
                       <div key={idx} className="bg-slate-50 p-4 rounded-2xl border border-slate-100">
-                        <strong className="text-indigo text-sm block mb-1 font-bold">{title}</strong>
+                        <strong className="text-marine text-sm block mb-1 font-bold">{title}</strong>
                         <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">{desc.join(':')}</p>
                       </div>
                     );
@@ -230,7 +230,7 @@ export const ServiceDetail = ({
             )}
 
             {service.eligibility && (
-              <div className="box-hover bg-gradient-to-br from-teal/10 via-white to-indigo/5 backdrop-blur-xl rounded-[28px] p-6 sm:p-8 shadow-3d border border-teal/20 space-y-3">
+              <div className="box-hover bg-gradient-to-br from-bgBot via-white to-bgTop backdrop-blur-xl rounded-[28px] p-6 sm:p-8 shadow-3d border border-teal/25 space-y-3">
                 <div className="w-10 h-10 rounded-xl bg-teal text-white flex items-center justify-center text-xl font-bold shadow-sm" aria-hidden="true">
                   🎯
                 </div>
@@ -239,7 +239,7 @@ export const ServiceDetail = ({
                   {service.eligibility}
                 </p>
                 <div className="pt-2 text-xs text-slate-700 font-semibold">
-                  • Life Sciences • Nursing • Pharmacy • B.Sc / M.Sc • Any Graduate
+- Life Sciences • Nursing • Pharmacy • B.Sc / M.Sc • Any Graduate
                 </div>
               </div>
             )}
@@ -253,7 +253,7 @@ export const ServiceDetail = ({
               <button
                 type="button"
                 onClick={handleContact}
-                className="w-full py-3.5 px-6 rounded-xl font-bold text-indigo bg-white shadow-md hover:bg-slate-50 transition-all text-sm cursor-pointer border-none min-h-[44px]"
+                className="w-full py-3.5 px-6 rounded-xl font-bold text-navy bg-white shadow-md hover:bg-bgTop transition-all text-sm cursor-pointer border-none min-h-[44px]"
               >
                 Inquire Now →
               </button>

@@ -1,4 +1,3 @@
-
 import React, { useState } from 'react';
 import { Reveal } from '../common/Reveal';
 
@@ -19,11 +18,11 @@ export const ContactSection = () => {
   };
 
   const handleSubmit = (e) => {
-  e.preventDefault();
+    e.preventDefault();
 
-  const whatsappNumber = "919791300897";
+    const whatsappNumber = "919791300897";
 
-  const whatsappMessage = `
+    const whatsappMessage = `
 Hello MedAorticx Healthtek,
 
 I would like to make an inquiry.
@@ -39,14 +38,14 @@ ${formData.message}
 Thank you.
   `.trim();
 
-  const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(
-    whatsappMessage
-  )}`;
+    const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(
+      whatsappMessage
+    )}`;
 
-  window.open(whatsappUrl, "_blank", "noopener,noreferrer");
+    window.open(whatsappUrl, "_blank", "noopener,noreferrer");
 
-  setStatus("success");
-};
+    setStatus("success");
+  };
 
   const handleReset = () => {
     setFormData({
@@ -66,16 +65,16 @@ Thank you.
         
         {/* Section Header */}
         <Reveal className="text-center max-w-3xl mx-auto mb-6 sm:mb-8">
-          <span className="inline-block bg-white/90 backdrop-blur-md px-4 py-1.5 rounded-full text-xs font-bold tracking-widest text-indigo uppercase shadow-btn-ghost mb-2.5 border border-indigo/10">
+          <span className="inline-block bg-bgTop px-4 py-1.5 rounded-full text-xs font-bold tracking-widest text-teal uppercase shadow-btn-ghost mb-2.5 border border-teal/25">
             Get In Touch
           </span>
 
-         <h2 id="contact-heading" className="text-2xl sm:text-3xl md:text-5xl font-extrabold text-ink mb-2.5">
-  Let's Optimize Your{' '}
-  <span className="bg-gradient-to-r from-[#003B5C] via-[#06B6D4] to-[#10B981] bg-clip-text text-transparent">
-    Healthcare Revenue
-  </span>
-</h2>
+          <h2 id="contact-heading" className="text-2xl sm:text-3xl md:text-5xl font-extrabold text-ink mb-2.5">
+            Let's Optimize Your{' '}
+            <span className="bg-gradient-to-r from-[#0B2545] via-[#0A5376] to-[#0D859C] bg-clip-text text-transparent">
+              Healthcare Revenue
+            </span>
+          </h2>
 
           <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
             Contact us for course enrollment, RCM recruitment, or tailored revenue cycle operations support.
@@ -85,10 +84,10 @@ Thank you.
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-6 items-start w-full">
           
           {/* Glassmorphic Contact Form */}
-          <Reveal className="lg:col-span-7 bg-white/90 backdrop-blur-xl rounded-[24px] sm:rounded-[28px] p-5 sm:p-7 shadow-3d border border-white/80 w-full box-border">
+          <Reveal className="lg:col-span-7 bg-white/90 backdrop-blur-xl rounded-[24px] sm:rounded-[28px] p-5 sm:p-7 shadow-3d border border-slate-200/80 w-full box-border">
             {status === 'success' ? (
               <div className="text-center py-6 space-y-2.5" role="alert">
-                <div className="w-12 h-12 rounded-full bg-emerald-100 text-emerald-700 text-xl flex items-center justify-center mx-auto animate-bounce shadow-md">
+                <div className="w-12 h-12 rounded-full bg-teal/15 text-teal text-xl flex items-center justify-center mx-auto animate-bounce shadow-md">
                   ✓
                 </div>
 
@@ -103,7 +102,7 @@ Thank you.
                 <button
                   type="button"
                   onClick={handleReset}
-                  className="mt-2.5 px-5 py-2 rounded-xl bg-indigo/10 text-indigo font-bold text-xs sm:text-sm hover:bg-brand-gradient hover:text-white transition-all cursor-pointer border-none shadow-sm min-h-[44px]"
+                  className="mt-2.5 px-5 py-2 rounded-xl bg-indigo/10 text-indigo font-bold text-xs sm:text-sm hover:bg-gradient-to-r hover:from-[#0B2545] hover:via-[#0A5376] hover:to-[#0D859C] hover:text-white transition-all cursor-pointer border-none shadow-sm min-h-[44px]"
                 >
                   Send Another Message
                 </button>
@@ -121,7 +120,7 @@ Thank you.
                 )}
 
                 <div>
-                  <label htmlFor="contact-name" className="block text-xs sm:text-sm font-bold text-slate-800 mb-1.5">
+                  <label htmlFor="contact-name" className="block text-xs sm:text-sm font-bold text-ink mb-1.5">
                     Full Name
                   </label>
 
@@ -134,13 +133,13 @@ Thank you.
                     onChange={handleChange}
                     disabled={status === 'loading'}
                     placeholder="e.g. Sarah Jenkins"
-                    className="w-full px-4 py-3 rounded-xl border border-indigo/15 bg-white/80 backdrop-blur-md focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo transition-all text-ink text-xs sm:text-sm shadow-inner min-h-[48px] disabled:opacity-60"
+                    className="w-full px-4 py-3 rounded-xl border border-indigo/15 bg-white/80 backdrop-blur-md focus:bg-white focus:outline-none focus:ring-2 focus:ring-teal transition-all text-ink text-xs sm:text-sm shadow-inner min-h-[48px] disabled:opacity-60"
                   />
                 </div>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
                   <div>
-                    <label htmlFor="contact-email" className="block text-xs sm:text-sm font-bold text-slate-800 mb-1.5">
+                    <label htmlFor="contact-email" className="block text-xs sm:text-sm font-bold text-ink mb-1.5">
                       Work / Personal Email
                     </label>
 
@@ -153,12 +152,12 @@ Thank you.
                       onChange={handleChange}
                       disabled={status === 'loading'}
                       placeholder="name@organization.com"
-                      className="w-full px-4 py-3 rounded-xl border border-indigo/15 bg-white/80 backdrop-blur-md focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo transition-all text-ink text-xs sm:text-sm shadow-inner min-h-[48px] disabled:opacity-60"
+                      className="w-full px-4 py-3 rounded-xl border border-indigo/15 bg-white/80 backdrop-blur-md focus:bg-white focus:outline-none focus:ring-2 focus:ring-teal transition-all text-ink text-xs sm:text-sm shadow-inner min-h-[48px] disabled:opacity-60"
                     />
                   </div>
 
                   <div>
-                    <label htmlFor="contact-phone" className="block text-xs sm:text-sm font-bold text-slate-800 mb-1.5">
+                    <label htmlFor="contact-phone" className="block text-xs sm:text-sm font-bold text-ink mb-1.5">
                       Phone Number
                     </label>
 
@@ -170,13 +169,13 @@ Thank you.
                       onChange={handleChange}
                       disabled={status === 'loading'}
                       placeholder="+91 97913 00897"
-                      className="w-full px-4 py-3 rounded-xl border border-indigo/15 bg-white/80 backdrop-blur-md focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo transition-all text-ink text-xs sm:text-sm shadow-inner min-h-[48px] disabled:opacity-60"
+                      className="w-full px-4 py-3 rounded-xl border border-indigo/15 bg-white/80 backdrop-blur-md focus:bg-white focus:outline-none focus:ring-2 focus:ring-teal transition-all text-ink text-xs sm:text-sm shadow-inner min-h-[48px] disabled:opacity-60"
                     />
                   </div>
                 </div>
 
                 <div>
-                  <label htmlFor="contact-interest" className="block text-xs sm:text-sm font-bold text-slate-800 mb-1.5">
+                  <label htmlFor="contact-interest" className="block text-xs sm:text-sm font-bold text-ink mb-1.5">
                     Interested In
                   </label>
 
@@ -186,7 +185,7 @@ Thank you.
                     value={formData.interest}
                     onChange={handleChange}
                     disabled={status === 'loading'}
-                    className="w-full px-4 py-3 rounded-xl border border-indigo/15 bg-white/80 backdrop-blur-md focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo transition-all text-ink text-xs sm:text-sm shadow-inner min-h-[48px] disabled:opacity-60"
+                    className="w-full px-4 py-3 rounded-xl border border-indigo/15 bg-white/80 backdrop-blur-md focus:bg-white focus:outline-none focus:ring-2 focus:ring-teal transition-all text-ink text-xs sm:text-sm shadow-inner min-h-[48px] disabled:opacity-60"
                   >
                     <option>Basic Medical Coding Training</option>
                     <option>Advanced Medical Coding Training</option>
@@ -197,7 +196,7 @@ Thank you.
                 </div>
 
                 <div>
-                  <label htmlFor="contact-message" className="block text-xs sm:text-sm font-bold text-slate-800 mb-1.5">
+                  <label htmlFor="contact-message" className="block text-xs sm:text-sm font-bold text-ink mb-1.5">
                     How Can We Help?
                   </label>
 
@@ -210,31 +209,31 @@ Thank you.
                     onChange={handleChange}
                     disabled={status === 'loading'}
                     placeholder="Tell us about your requirements, course inquiry, or recruitment needs..."
-                    className="w-full px-4 py-3 rounded-xl border border-indigo/15 bg-white/80 backdrop-blur-md focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo transition-all text-ink text-xs sm:text-sm shadow-inner min-h-[96px] disabled:opacity-60"
+                    className="w-full px-4 py-3 rounded-xl border border-indigo/15 bg-white/80 backdrop-blur-md focus:bg-white focus:outline-none focus:ring-2 focus:ring-teal transition-all text-ink text-xs sm:text-sm shadow-inner min-h-[96px] disabled:opacity-60"
                   ></textarea>
                 </div>
 
                 <button
-  type="submit"
-  disabled={status === 'loading'}
-  className="w-full py-3.5 rounded-xl font-bold text-white bg-gradient-to-r from-[#06B6D4] to-[#10B981] shadow-3d hover:opacity-95 hover:scale-[1.01] transition-all text-xs sm:text-sm cursor-pointer border-none min-h-[48px] flex items-center justify-center gap-2 disabled:opacity-75 disabled:cursor-not-allowed"
->
-  {status === 'loading' ? (
-    <>
-      <span className="w-4 h-4 rounded-full border-2 border-white border-t-transparent animate-spin inline-block" aria-hidden="true" />
-      <span>Sending Message...</span>
-    </>
-  ) : (
-    <span>Send Message →</span>
-  )}
-</button>
+                  type="submit"
+                  disabled={status === 'loading'}
+                  className="w-full py-3.5 rounded-xl font-bold text-white bg-gradient-to-r from-[#0B2545] via-[#0A5376] to-[#0D859C] shadow-3d hover:opacity-95 hover:scale-[1.01] transition-all text-xs sm:text-sm cursor-pointer border-none min-h-[48px] flex items-center justify-center gap-2 disabled:opacity-75 disabled:cursor-not-allowed"
+                >
+                  {status === 'loading' ? (
+                    <>
+                      <span className="w-4 h-4 rounded-full border-2 border-white border-t-transparent animate-spin inline-block" aria-hidden="true" />
+                      <span>Sending Message...</span>
+                    </>
+                  ) : (
+                    <span>Send Message →</span>
+                  )}
+                </button>
               </form>
             )}
           </Reveal>
 
           {/* Contact Details Card */}
           <Reveal className="lg:col-span-5 space-y-4 w-full box-border">
-            <div className="bg-white/85 backdrop-blur-xl p-5 sm:p-6 rounded-3xl shadow-3d border border-white/80 space-y-4 w-full box-border">
+            <div className="bg-white/85 backdrop-blur-xl p-5 sm:p-6 rounded-3xl shadow-3d border border-slate-200/80 space-y-4 w-full box-border">
               
               <h3 className="text-base sm:text-lg font-bold text-ink">
                 MedAorticx Healthtek
@@ -249,7 +248,7 @@ Thank you.
               <div className="border-t border-indigo/10 pt-3.5 space-y-3">
                 
                 <div className="flex items-center gap-2.5">
-                  <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-indigo/20 to-violet/20 text-indigo flex items-center justify-center text-sm shadow-sm shrink-0" aria-hidden="true">
+                  <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-indigo/15 to-violet/15 text-indigo flex items-center justify-center text-sm shadow-sm shrink-0" aria-hidden="true">
                     ✉️
                   </div>
 
@@ -265,7 +264,7 @@ Thank you.
                 </div>
 
                 <div className="flex items-center gap-2.5">
-                  <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-teal/20 to-teal-light/20 text-teal flex items-center justify-center text-sm shadow-sm shrink-0" aria-hidden="true">
+                  <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-teal/15 to-tealLight/15 text-teal flex items-center justify-center text-sm shadow-sm shrink-0" aria-hidden="true">
                     📞
                   </div>
 
@@ -276,7 +275,7 @@ Thank you.
 
                     <a
                       href="tel:+919791300897"
-                      className="text-xs sm:text-sm font-bold text-ink hover:text-indigo transition-colors no-underline"
+                      className="text-xs sm:text-sm font-bold text-ink hover:text-teal transition-colors no-underline"
                     >
                       +91 97913 00897
                     </a>
@@ -284,7 +283,7 @@ Thank you.
                 </div>
 
                 <div className="flex items-center gap-2.5">
-                  <div className="w-9 h-9 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-sm shadow-sm shrink-0" aria-hidden="true">
+                  <div className="w-9 h-9 rounded-xl bg-bgBot text-marine flex items-center justify-center text-sm shadow-sm shrink-0" aria-hidden="true">
                     🎧
                   </div>
 
@@ -309,4 +308,3 @@ Thank you.
     </section>
   );
 };
-

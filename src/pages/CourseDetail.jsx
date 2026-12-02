@@ -45,7 +45,7 @@ export const CourseDetail = ({ courseId: propCourseId, onBack: propOnBack, onNav
           <button
             type="button"
             onClick={handleBack}
-            className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white/90 backdrop-blur-md text-indigo font-bold text-sm shadow-btn-ghost hover:bg-white hover:-translate-x-0.5 transition-all cursor-pointer border border-indigo/10 min-h-[48px]"
+            className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white/90 backdrop-blur-md text-indigo font-bold text-sm shadow-btn-ghost hover:bg-white hover:-translate-x-0.5 transition-all cursor-pointer border border-indigo/15 min-h-[48px]"
             aria-label="Back to all courses"
           >
             ← Back to All Courses
@@ -57,7 +57,7 @@ export const CourseDetail = ({ courseId: propCourseId, onBack: propOnBack, onNav
                 <button
                   type="button"
                   onClick={() => navigate('/#home')}
-                  className="p-0 border-0 bg-transparent text-slate-600 hover:text-indigo transition-colors cursor-pointer font-semibold underline-offset-2 hover:underline focus:outline-none focus:ring-2 focus:ring-indigo/40 rounded-sm"
+                  className="p-0 border-0 bg-transparent text-slate-600 hover:text-teal transition-colors cursor-pointer font-semibold underline-offset-2 hover:underline focus:outline-none focus:ring-2 focus:ring-teal/40 rounded-sm"
                 >
                   Home
                 </button>
@@ -67,13 +67,13 @@ export const CourseDetail = ({ courseId: propCourseId, onBack: propOnBack, onNav
                 <button
                   type="button"
                   onClick={handleBack}
-                  className="p-0 border-0 bg-transparent text-slate-600 hover:text-indigo transition-colors cursor-pointer font-semibold underline-offset-2 hover:underline focus:outline-none focus:ring-2 focus:ring-indigo/40 rounded-sm"
+                  className="p-0 border-0 bg-transparent text-slate-600 hover:text-teal transition-colors cursor-pointer font-semibold underline-offset-2 hover:underline focus:outline-none focus:ring-2 focus:ring-teal/40 rounded-sm"
                 >
                   Courses
                 </button>
               </li>
               <li aria-hidden="true" className="text-slate-400">/</li>
-              <li aria-current="page" className="text-indigo font-bold">
+              <li aria-current="page" className="text-marine font-bold">
                 {course.title}
               </li>
             </ol>
@@ -81,16 +81,16 @@ export const CourseDetail = ({ courseId: propCourseId, onBack: propOnBack, onNav
         </div>
 
         {/* Hero Banner Card */}
-        <div className="bg-white/90 backdrop-blur-xl rounded-[32px] p-6 sm:p-10 md:p-14 shadow-3d border border-white/80 mb-10 relative overflow-hidden">
-          <div className={`h-3 w-full absolute top-0 left-0 ${isPurple ? 'bg-gradient-to-r from-violet to-indigo' : 'bg-gradient-to-r from-indigo to-teal'}`} />
+        <div className="bg-white/90 backdrop-blur-xl rounded-[32px] p-6 sm:p-10 md:p-14 shadow-3d border border-slate-200/80 mb-10 relative overflow-hidden">
+          <div className={`h-3 w-full absolute top-0 left-0 ${isPurple ? 'bg-gradient-to-r from-navy to-marine' : 'bg-gradient-to-r from-marine to-teal'}`} />
 
           <div className="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
             <div className="space-y-4 max-w-3xl">
               <div className="flex items-center gap-2 flex-wrap">
                 <span className={`text-xs font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-full border ${
                   isPurple 
-                    ? 'bg-purple-50 text-purple-800 border-purple-200' 
-                    : 'bg-indigo-50 text-indigo border-indigo-200'
+                    ? 'bg-bgTop text-navy border-navy/20' 
+                    : 'bg-bgBot text-marine border-teal/25'
                 }`}>
                   {course.badge}
                 </span>
@@ -103,7 +103,7 @@ export const CourseDetail = ({ courseId: propCourseId, onBack: propOnBack, onNav
                 {course.title}
               </h1>
 
-              <p className="text-base sm:text-lg font-bold text-indigo leading-snug">
+              <p className="text-base sm:text-lg font-bold text-teal leading-snug">
                 "{course.tagline}"
               </p>
 
@@ -179,16 +179,16 @@ export const CourseDetail = ({ courseId: propCourseId, onBack: propOnBack, onNav
           <div className="lg:col-span-8 space-y-6">
             
             {activeTab === 'syllabus' && (
-              <div className="box-hover bg-white/90 backdrop-blur-xl rounded-[28px] p-6 sm:p-8 md:p-10 shadow-3d border border-white/80 space-y-6">
+              <div className="box-hover bg-white/90 backdrop-blur-xl rounded-[28px] p-6 sm:p-8 md:p-10 shadow-3d border border-slate-200/80 space-y-6">
                 <div className="flex items-center justify-between border-b border-slate-100 pb-4">
                   <h2 className="text-xl sm:text-2xl font-extrabold text-ink">Comprehensive Syllabus Curriculum</h2>
-                  <span className="text-xs font-bold text-indigo bg-indigo/10 px-3 py-1 rounded-full">{course.whatYouLearn.length} Core Modules</span>
+                  <span className="text-xs font-bold text-marine bg-bgTop px-3 py-1 rounded-full">{course.whatYouLearn.length} Core Modules</span>
                 </div>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
                   {course.whatYouLearn.map((item, idx) => (
-                    <div key={idx} className="flex items-start gap-3 bg-slate-50/90 p-4 rounded-2xl border border-slate-100 hover:border-indigo/20 transition-colors">
-                      <span className="w-6 h-6 rounded-full bg-indigo/10 text-indigo flex items-center justify-center text-xs font-extrabold shrink-0 mt-0.5" aria-hidden="true">
+                    <div key={idx} className="flex items-start gap-3 bg-slate-50/90 p-4 rounded-2xl border border-slate-100 hover:border-teal/30 transition-colors">
+                      <span className="w-6 h-6 rounded-full bg-teal/15 text-marine flex items-center justify-center text-xs font-extrabold shrink-0 mt-0.5" aria-hidden="true">
                         {idx + 1}
                       </span>
                       <span className="text-xs sm:text-sm font-bold text-slate-800 leading-snug">{item}</span>
@@ -199,16 +199,16 @@ export const CourseDetail = ({ courseId: propCourseId, onBack: propOnBack, onNav
             )}
 
             {activeTab === 'highlights' && (
-              <div className="box-hover bg-white/90 backdrop-blur-xl rounded-[28px] p-6 sm:p-8 md:p-10 shadow-3d border border-white/80 space-y-6">
+              <div className="box-hover bg-white/90 backdrop-blur-xl rounded-[28px] p-6 sm:p-8 md:p-10 shadow-3d border border-slate-200/80 space-y-6">
                 <div className="flex items-center justify-between border-b border-slate-100 pb-4">
                   <h2 className="text-xl sm:text-2xl font-extrabold text-ink">Program Highlights & Practical Training</h2>
-                  <span className="text-xs font-bold text-emerald-700 bg-emerald-100 px-3 py-1 rounded-full">Job-Ready Standard</span>
+                  <span className="text-xs font-bold text-teal bg-bgBot px-3 py-1 rounded-full">Job-Ready Standard</span>
                 </div>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
                   {course.highlights.map((hl, idx) => (
-                    <div key={idx} className="flex items-center gap-3 bg-emerald-50/60 p-4 rounded-2xl border border-emerald-100">
-                      <span className="w-6 h-6 rounded-full bg-emerald-600 text-white flex items-center justify-center text-xs font-bold shrink-0" aria-hidden="true">
+                    <div key={idx} className="flex items-center gap-3 bg-bgBot/70 p-4 rounded-2xl border border-teal/20">
+                      <span className="w-6 h-6 rounded-full bg-teal text-white flex items-center justify-center text-xs font-bold shrink-0" aria-hidden="true">
                         ✓
                       </span>
                       <span className="text-xs sm:text-sm font-bold text-slate-800">{hl}</span>
@@ -219,16 +219,16 @@ export const CourseDetail = ({ courseId: propCourseId, onBack: propOnBack, onNav
             )}
 
             {activeTab === 'whatYouGet' && (
-              <div className="box-hover bg-white/90 backdrop-blur-xl rounded-[28px] p-6 sm:p-8 md:p-10 shadow-3d border border-white/80 space-y-6">
+              <div className="box-hover bg-white/90 backdrop-blur-xl rounded-[28px] p-6 sm:p-8 md:p-10 shadow-3d border border-slate-200/80 space-y-6">
                 <div className="flex items-center justify-between border-b border-slate-100 pb-4">
                   <h2 className="text-xl sm:text-2xl font-extrabold text-ink">Deliverables & Student Benefits</h2>
-                  <span className="text-xs font-bold text-violet bg-purple-50 px-3 py-1 rounded-full">Included In Program</span>
+                  <span className="text-xs font-bold text-marine bg-bgTop px-3 py-1 rounded-full">Included In Program</span>
                 </div>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
                   {course.whatYouGet.map((item, idx) => (
-                    <div key={idx} className="flex items-center gap-3 bg-purple-50/60 p-4 rounded-2xl border border-purple-100">
-                      <span className="w-6 h-6 rounded-full bg-violet text-white flex items-center justify-center text-xs font-bold shrink-0" aria-hidden="true">
+                    <div key={idx} className="flex items-center gap-3 bg-bgTop/80 p-4 rounded-2xl border border-marine/15">
+                      <span className="w-6 h-6 rounded-full bg-marine text-white flex items-center justify-center text-xs font-bold shrink-0" aria-hidden="true">
                         ★
                       </span>
                       <span className="text-xs sm:text-sm font-bold text-slate-800">{item}</span>
@@ -244,7 +244,7 @@ export const CourseDetail = ({ courseId: propCourseId, onBack: propOnBack, onNav
           <div className="lg:col-span-4 space-y-6">
             
             {/* Enrollment Action Card */}
-            <div className="box-hover bg-white/90 backdrop-blur-xl rounded-[28px] p-6 sm:p-8 shadow-3d border border-white/80 space-y-4">
+            <div className="box-hover bg-white/90 backdrop-blur-xl rounded-[28px] p-6 sm:p-8 shadow-3d border border-slate-200/80 space-y-4">
               <h3 className="text-lg font-extrabold text-ink">Ready to Start?</h3>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                 Join MedAorticX Healthtek Academy to master real-world medical coding guidelines, anatomy, and documentation.
@@ -260,8 +260,8 @@ export const CourseDetail = ({ courseId: propCourseId, onBack: propOnBack, onNav
             </div>
 
             {/* Placement Assistance Badge */}
-            <div className="bg-gradient-to-br from-emerald-50 to-teal/10 rounded-[28px] p-6 border border-emerald-200/60 shadow-sm space-y-2.5">
-              <div className="flex items-center gap-2 text-emerald-800 font-bold text-sm">
+            <div className="bg-gradient-to-br from-bgTop to-bgBot rounded-[28px] p-6 border border-teal/25 shadow-sm space-y-2.5">
+              <div className="flex items-center gap-2 text-marine font-bold text-sm">
                 <span className="text-xl" aria-hidden="true">🤝</span>
                 <span>Placement Assistance Guaranteed</span>
               </div>

@@ -40,15 +40,15 @@ export const CoursesSection = ({ onSelectCourse }) => {
         
         {/* Section Header */}
         <Reveal className="text-center max-w-3xl mx-auto mb-5 sm:mb-6">
-          <span className="inline-block bg-white/90 backdrop-blur-md px-4 py-1.5 rounded-full text-xs font-bold tracking-widest text-tealDark uppercase shadow-btn-ghost mb-2 border border-tealDark/20">
+          <span className="inline-block bg-bgTop px-4 py-1.5 rounded-full text-xs font-bold tracking-widest text-teal uppercase shadow-btn-ghost mb-2 border border-teal/25">
             MEDICAL CODING ACADEMY
           </span>
-         <h2 id="courses-heading" className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-[#161b3d] mb-2 leading-tight">
-  Medical Coding{' '}
-  <span className="bg-gradient-to-r from-[#003B5C] via-[#06B6D4] to-[#10B981] bg-clip-text text-transparent">
-    Training Programs
-  </span>
-</h2>
+          <h2 id="courses-heading" className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-ink mb-2 leading-tight">
+            Medical Coding{' '}
+            <span className="bg-gradient-to-r from-[#0B2545] via-[#0A5376] to-[#0D859C] bg-clip-text text-transparent">
+              Training Programs
+            </span>
+          </h2>
           <p className="text-slate-600 text-sm sm:text-base md:text-lg leading-relaxed">
             Choose from our specialized programs — the entire card is clickable.
           </p>
@@ -87,8 +87,6 @@ export const CoursesSection = ({ onSelectCourse }) => {
             );
           })}
         </div>
-
-     
 
       </div>
     </section>

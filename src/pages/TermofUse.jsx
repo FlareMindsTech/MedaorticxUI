@@ -18,10 +18,11 @@ import { Link } from "react-router-dom";
 import termsHeroImg from '../assets/Termofuse.avif';
 
 const COLORS = {
-  navy: "#14243D",
-  cyan: "#12B5D0",
-  green: "#18B99A",
-  light: "#F6FBFD",
+  navy: "#0B2545",
+  marine: "#0A5376",
+  cyan: "#0D859C",
+  tealLight: "#139BB3",
+  light: "#F1F6FA",
 };
 
 const sections = [
@@ -101,7 +102,7 @@ const sections = [
             <li key={index} className="flex gap-3 items-start">
               <span
                 className="mt-1.5 h-2 w-2 rounded-full shrink-0"
-                style={{ backgroundColor: COLORS.green }}
+                style={{ backgroundColor: COLORS.cyan }}
               />
               <span>{item}</span>
             </li>
@@ -226,7 +227,7 @@ function SectionCard({ section, index }) {
           <div
             className="relative z-10 w-12 h-12 md:w-14 md:h-14 rounded-2xl flex items-center justify-center text-white shadow-lg"
             style={{
-              background: `linear-gradient(135deg, ${COLORS.cyan}, ${COLORS.green})`,
+              background: `linear-gradient(135deg, ${COLORS.navy}, ${COLORS.marine} 50%, ${COLORS.cyan})`,
             }}
           >
             <Icon size={23} />
@@ -236,7 +237,7 @@ function SectionCard({ section, index }) {
             <div
               className="w-px flex-1 mt-4 min-h-[80px]"
               style={{
-                background: `linear-gradient(to bottom, ${COLORS.cyan}, ${COLORS.green}, transparent)`,
+                background: `linear-gradient(to bottom, ${COLORS.navy}, ${COLORS.cyan}, transparent)`,
               }}
             />
           )}
@@ -250,7 +251,7 @@ function SectionCard({ section, index }) {
           <div
             className="absolute top-0 left-0 right-0 h-1"
             style={{
-              background: `linear-gradient(90deg, ${COLORS.cyan}, ${COLORS.green})`,
+              background: `linear-gradient(90deg, ${COLORS.navy}, ${COLORS.marine}, ${COLORS.cyan})`,
             }}
           />
 
@@ -288,7 +289,7 @@ function SectionCard({ section, index }) {
           <div
             className="absolute -bottom-12 -right-12 w-32 h-32 rounded-full opacity-[0.05] group-hover:scale-150 transition-transform duration-700"
             style={{
-              background: `linear-gradient(135deg, ${COLORS.cyan}, ${COLORS.green})`,
+              background: `linear-gradient(135deg, ${COLORS.navy}, ${COLORS.cyan})`,
             }}
           />
         </div>
@@ -305,9 +306,9 @@ export default function TermsOfUse() {
           background:
             linear-gradient(
               180deg,
-              #F6FBFD 0%,
+              #F1F6FA 0%,
               #FFFFFF 45%,
-              #F6FBFD 100%
+              #F1F6FA 100%
             );
           color: ${COLORS.navy};
         }
@@ -382,7 +383,7 @@ export default function TermsOfUse() {
           content: "";
           position: absolute;
           inset: -12px;
-          border: 1px solid rgba(18,181,208,.3);
+          border: 1px solid rgba(19,155,179,.32);
           border-radius: 32px;
           animation: borderPulse 3s ease-in-out infinite;
         }
@@ -471,7 +472,7 @@ export default function TermsOfUse() {
         className="terms-page min-h-screen"
         style={{
           background:
-            "linear-gradient(180deg, #F6FBFD 0%, #FFFFFF 45%, #F6FBFD 100%)",
+            "linear-gradient(180deg, #F1F6FA 0%, #FFFFFF 45%, #F1F6FA 100%)",
         }}
       >
         {/* ================= HERO ================= */}
@@ -479,7 +480,7 @@ export default function TermsOfUse() {
           className="relative overflow-hidden"
           style={{
             background:
-              "linear-gradient(135deg, #0B1B32 0%, #14243D 45%, #0F3448 100%)",
+              "linear-gradient(135deg, #07192F 0%, #0B2545 50%, #0A5376 100%)",
           }}
         >
           <div className="terms-hero-grid absolute inset-0" />
@@ -492,14 +493,14 @@ export default function TermsOfUse() {
 
           <div
             className="terms-orb-two absolute top-40 right-0 w-80 h-80 rounded-full blur-3xl opacity-20"
-            style={{ backgroundColor: COLORS.green }}
+            style={{ backgroundColor: COLORS.marine }}
           />
 
           <div className="relative max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-10 md:py-16">
             {/* Back */}
             <Link
               to="/"
-              className="inline-flex items-center gap-2 text-white/70 hover:text-white transition-colors text-sm font-medium mb-12"
+              className="inline-flex items-center gap-2 text-white/75 hover:text-white transition-colors text-sm font-medium mb-12"
             >
               <ArrowLeft size={17} />
               Back to Home
@@ -511,9 +512,9 @@ export default function TermsOfUse() {
                 <div
                   className="terms-meta inline-flex items-center gap-2 px-4 py-2 rounded-full border mb-7"
                   style={{
-                    borderColor: "rgba(18,181,208,.35)",
-                    backgroundColor: "rgba(18,181,208,.08)",
-                    color: "#8FEAF5",
+                    borderColor: "rgba(19,155,179,.35)",
+                    backgroundColor: "rgba(13,133,156,.14)",
+                    color: "#E4F5F8",
                   }}
                 >
                   <FileText size={15} />
@@ -529,7 +530,7 @@ export default function TermsOfUse() {
                   <span
                     className="block"
                     style={{
-                      background: `linear-gradient(90deg, ${COLORS.cyan}, ${COLORS.green})`,
+                      background: `linear-gradient(90deg, ${COLORS.tealLight}, ${COLORS.cyan}, #38BDF8)`,
                       WebkitBackgroundClip: "text",
                       WebkitTextFillColor: "transparent",
                     }}
@@ -544,14 +545,14 @@ export default function TermsOfUse() {
                 </p>
 
                 <div className="terms-meta mt-8 flex flex-wrap gap-4">
-             <div className="px-5 py-3 rounded-2xl bg-[#14243D]/80 border border-white/10">
+                  <div className="px-5 py-3 rounded-2xl bg-[#0B2545]/85 border border-white/10">
                     <p className="text-xs text-slate-400">Effective Date</p>
                     <p className="text-sm font-semibold text-white mt-1">
                       September 11, 2026
                     </p>
                   </div>
 
-             <div className="px-5 py-3 rounded-2xl bg-[#14243D]/80 border border-white/10">
+                  <div className="px-5 py-3 rounded-2xl bg-[#0B2545]/85 border border-white/10">
                     <p className="text-xs text-slate-400">Document</p>
                     <p className="text-sm font-semibold text-white mt-1">
                       Website Terms
@@ -569,15 +570,15 @@ export default function TermsOfUse() {
                     className="terms-shine w-full h-[360px] md:h-[440px] object-cover"
                   />
 
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#14243D] via-transparent to-transparent" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#0B2545] via-transparent to-transparent" />
 
                   {/* Floating badge */}
-               <div className="absolute left-5 bottom-5 right-5 p-5 rounded-2xl bg-[#14243D]/90 backdrop-blur-xl border border-white/20">
+                  <div className="absolute left-5 bottom-5 right-5 p-5 rounded-2xl bg-[#0B2545]/90 backdrop-blur-xl border border-white/20">
                     <div className="flex items-center gap-4">
                       <div
                         className="w-12 h-12 rounded-xl flex items-center justify-center text-white"
                         style={{
-                          background: `linear-gradient(135deg, ${COLORS.cyan}, ${COLORS.green})`,
+                          background: `linear-gradient(135deg, ${COLORS.navy}, ${COLORS.marine} 50%, ${COLORS.cyan})`,
                         }}
                       >
                         <Scale size={22} />
@@ -599,7 +600,7 @@ export default function TermsOfUse() {
           </div>
 
           {/* Bottom curve */}
-          <div className="absolute bottom-0 left-0 right-0 h-12 bg-[#F6FBFD] rounded-t-[50%]" />
+          <div className="absolute bottom-0 left-0 right-0 h-12 bg-[#F1F6FA] rounded-t-[50%]" />
         </section>
 
         {/* ================= INTRO ================= */}
@@ -629,7 +630,7 @@ export default function TermsOfUse() {
             <div
               className="hidden md:flex w-16 h-16 rounded-2xl items-center justify-center"
               style={{
-                backgroundColor: "rgba(18,181,208,.1)",
+                backgroundColor: "rgba(13,133,156,.12)",
                 color: COLORS.cyan,
               }}
             >
@@ -657,7 +658,7 @@ export default function TermsOfUse() {
             className="absolute inset-0"
             style={{
               background:
-                "linear-gradient(135deg, #0B1B32 0%, #14243D 50%, #0F3448 100%)",
+                "linear-gradient(135deg, #07192F 0%, #0B2545 50%, #0A5376 100%)",
             }}
           />
 
@@ -668,7 +669,7 @@ export default function TermsOfUse() {
 
           <div
             className="terms-orb-two absolute right-0 top-0 w-80 h-80 rounded-full blur-3xl opacity-20"
-            style={{ backgroundColor: COLORS.green }}
+            style={{ backgroundColor: COLORS.marine }}
           />
 
           <div className="relative max-w-6xl mx-auto px-5 sm:px-8 py-16 md:py-20">
@@ -676,7 +677,7 @@ export default function TermsOfUse() {
               <div
                 className="mx-auto w-16 h-16 rounded-2xl flex items-center justify-center text-white mb-6"
                 style={{
-                  background: `linear-gradient(135deg, ${COLORS.cyan}, ${COLORS.green})`,
+                  background: `linear-gradient(135deg, ${COLORS.navy}, ${COLORS.marine} 50%, ${COLORS.cyan})`,
                 }}
               >
                 <Mail size={27} />
@@ -684,7 +685,7 @@ export default function TermsOfUse() {
 
               <p
                 className="text-sm font-bold tracking-[0.2em] uppercase"
-                style={{ color: "#7DE8E4" }}
+                style={{ color: "#E4F5F8" }}
               >
                 HAVE A QUESTION?
               </p>
@@ -708,8 +709,8 @@ export default function TermsOfUse() {
                   <div
                     className="w-11 h-11 rounded-xl flex items-center justify-center"
                     style={{
-                      backgroundColor: "rgba(18,181,208,.15)",
-                      color: "#6DE6F4",
+                      backgroundColor: "rgba(13,133,156,.18)",
+                      color: COLORS.tealLight,
                     }}
                   >
                     <Mail size={20} />
@@ -732,8 +733,8 @@ export default function TermsOfUse() {
                   <div
                     className="w-11 h-11 rounded-xl flex items-center justify-center"
                     style={{
-                      backgroundColor: "rgba(24,185,154,.15)",
-                      color: "#65E0C3",
+                      backgroundColor: "rgba(19,155,179,.18)",
+                      color: "#E4F5F8",
                     }}
                   >
                     <Phone size={20} />
@@ -754,7 +755,7 @@ export default function TermsOfUse() {
                 to="/"
                 className="inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-bold text-white transition-all hover:-translate-y-1"
                 style={{
-                  background: `linear-gradient(90deg, ${COLORS.cyan}, ${COLORS.green})`,
+                  background: `linear-gradient(90deg, ${COLORS.navy}, ${COLORS.marine}, ${COLORS.cyan})`,
                 }}
               >
                 <ArrowLeft size={17} />

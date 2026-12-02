@@ -47,6 +47,10 @@ const CareersPage = lazy(() =>
   import('./pages/CareersPage')
 );
 
+const RefundPolicyPage = lazy(() =>
+  import('./pages/RefundPOlicyPage')
+);
+
 const BackEndRevenueCycleServicesPage = lazy(() =>
   import('./services/BackEndRevenueCycleServicesPage').then(m => ({
     default: m.BackEndRevenueCycleServicesPage
@@ -296,7 +300,8 @@ export default function App() {
     location.pathname.startsWith('/courses') ||
     location.pathname.startsWith('/careers') ||
     location.pathname === '/privacy-policy' ||
-    location.pathname === '/terms';
+    location.pathname === '/terms' ||
+    location.pathname === '/refund-policy';
 
 
   const subpageActiveSection =
@@ -505,6 +510,16 @@ export default function App() {
                 element={
                   <TermsOfUse />
                 }
+              />
+
+
+              {/* =========================================
+                  REFUND & CANCELLATION POLICY
+              ========================================= */}
+
+              <Route
+                path="/refund-policy"
+                element={<RefundPolicyPage />}
               />
 
 

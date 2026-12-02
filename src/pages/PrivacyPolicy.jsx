@@ -53,7 +53,7 @@ export default function PrivacyPolicy() {
   };
 
   return (
-    <main className="privacy-page min-h-screen bg-[#F6FBFD] text-[#14243D] overflow-hidden">
+    <main className="privacy-page min-h-screen bg-[#F1F6FA] text-[#0B2545] overflow-hidden">
 
       {/* =====================================================
           HERO
@@ -61,7 +61,7 @@ export default function PrivacyPolicy() {
 
       <section className="privacy-hero relative overflow-hidden">
 
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_15%_20%,rgba(18,181,208,0.16),transparent_28%),radial-gradient(circle_at_85%_15%,rgba(24,185,154,0.14),transparent_25%),linear-gradient(135deg,#ffffff,#f6fbfd)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_15%_20%,rgba(13,133,156,0.16),transparent_28%),radial-gradient(circle_at_85%_15%,rgba(10,83,118,0.14),transparent_25%),linear-gradient(135deg,#ffffff,#f1f6fa)]" />
 
         <div className="privacy-grid absolute inset-0 opacity-40" />
 
@@ -73,7 +73,7 @@ export default function PrivacyPolicy() {
 
           <Link
             to="/"
-            className="privacy-back inline-flex items-center gap-2 text-sm font-semibold text-slate-500 hover:text-[#12B5D0] transition-colors mb-14"
+            className="privacy-back inline-flex items-center gap-2 text-sm font-semibold text-slate-500 hover:text-[#0D859C] transition-colors mb-14"
           >
             <ArrowLeft size={17} />
             Back to Home
@@ -84,8 +84,8 @@ export default function PrivacyPolicy() {
             {/* LEFT */}
             <div className="privacy-hero-content">
 
-              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/80 border border-[#12B5D0]/20 shadow-sm text-xs font-bold uppercase tracking-[0.18em] text-[#18B99A] mb-6">
-                <span className="w-2 h-2 rounded-full bg-[#18B99A] animate-pulse" />
+              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/80 border border-[#0D859C]/25 shadow-sm text-xs font-bold uppercase tracking-[0.18em] text-[#0A5376] mb-6">
+                <span className="w-2 h-2 rounded-full bg-[#0D859C] animate-pulse" />
                 Privacy & Data Protection
               </div>
 
@@ -95,32 +95,32 @@ export default function PrivacyPolicy() {
 
                   <div className="privacy-shield-glow absolute inset-0 rounded-[26px]" />
 
-                  <div className="relative w-20 h-20 sm:w-24 sm:h-24 rounded-[26px] bg-[#14243D] flex items-center justify-center shadow-2xl">
+                  <div className="relative w-20 h-20 sm:w-24 sm:h-24 rounded-[26px] bg-[#0B2545] flex items-center justify-center shadow-2xl">
                     <ShieldCheck
                       size={42}
                       strokeWidth={1.7}
-                      className="text-[#8DE7F0]"
+                      className="text-[#E4F5F8]"
                     />
 
-                    <span className="absolute -right-2 -top-2 w-7 h-7 rounded-full bg-[#18B99A] border-4 border-white flex items-center justify-center">
+                    <span className="absolute -right-2 -top-2 w-7 h-7 rounded-full bg-[#0D859C] border-4 border-white flex items-center justify-center">
                       <Lock size={12} className="text-white" />
                     </span>
                   </div>
 
                 </div>
 
-            <div>
-  <div className="text-sm font-bold uppercase tracking-[0.2em] text-[#18B99A] mb-2">
-    MedAorticX HealthTek
-  </div>
+                <div>
+                  <div className="text-sm font-bold uppercase tracking-[0.2em] text-[#0A5376] mb-2">
+                    MedAorticX HealthTek
+                  </div>
 
-  <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight text-[#14243D] leading-[1.05]">
-    Privacy
-    <span className="block bg-gradient-to-r from-[#003B5C] via-[#06B6D4] to-[#10B981] bg-clip-text text-transparent">
-      Policy
-    </span>
-  </h1>
-</div>
+                  <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight text-[#0B2545] leading-[1.05]">
+                    Privacy
+                    <span className="block bg-gradient-to-r from-[#0B2545] via-[#0A5376] to-[#0D859C] bg-clip-text text-transparent">
+                      Policy
+                    </span>
+                  </h1>
+                </div>
 
               </div>
 
@@ -149,7 +149,7 @@ export default function PrivacyPolicy() {
               </div>
 
               <div className="mt-7 inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white border border-slate-200 shadow-sm text-sm font-medium text-slate-600">
-                <FileCheck size={16} className="text-[#12B5D0]" />
+                <FileCheck size={16} className="text-[#0D859C]" />
                 Effective Date: September 11, 2026
               </div>
 
@@ -168,7 +168,7 @@ export default function PrivacyPolicy() {
 
               <ChevronDown
                 size={20}
-                className="animate-bounce text-[#12B5D0]"
+                className="animate-bounce text-[#0D859C]"
               />
             </div>
           </div>
@@ -186,7 +186,7 @@ export default function PrivacyPolicy() {
 
           <div className="relative">
 
-            <div className="privacy-timeline absolute left-[24px] sm:left-[31px] top-0 bottom-0 w-px bg-gradient-to-b from-[#12B5D0] via-[#18B99A] to-transparent" />
+            <div className="privacy-timeline absolute left-[24px] sm:left-[31px] top-0 bottom-0 w-px bg-gradient-to-b from-[#0B2545] via-[#0D859C] to-transparent" />
 
             {/* 01 */}
             <AnimatedPolicyCard
@@ -405,14 +405,14 @@ export default function PrivacyPolicy() {
               CONTACT
           ===================================================== */}
 
-         <section
-  ref={addSectionRef}
-  className="privacy-contact relative overflow-hidden mt-14 rounded-[32px] bg-[#14243D] p-7 sm:p-10 lg:p-12"
->
+          <section
+            ref={addSectionRef}
+            className="privacy-contact relative overflow-hidden mt-14 rounded-[32px] bg-[#0B2545] p-7 sm:p-10 lg:p-12"
+          >
 
             <div className="absolute inset-0 opacity-30">
-              <div className="absolute right-0 top-0 w-80 h-80 rounded-full bg-[#12B5D0] blur-[100px]" />
-              <div className="absolute left-0 bottom-0 w-80 h-80 rounded-full bg-[#18B99A] blur-[100px]" />
+              <div className="absolute right-0 top-0 w-80 h-80 rounded-full bg-[#0D859C] blur-[100px]" />
+              <div className="absolute left-0 bottom-0 w-80 h-80 rounded-full bg-[#0A5376] blur-[100px]" />
             </div>
 
             <div className="relative grid lg:grid-cols-[1fr_0.8fr] gap-10 items-center">
@@ -422,11 +422,11 @@ export default function PrivacyPolicy() {
                 <div className="flex items-center gap-3 mb-5">
 
                   <div className="w-12 h-12 rounded-2xl bg-white/10 flex items-center justify-center">
-                    <Mail size={22} className="text-[#8DE7F0]" />
+                    <Mail size={22} className="text-[#E4F5F8]" />
                   </div>
 
                   <div>
-                    <div className="text-xs uppercase tracking-[0.25em] text-[#8DE7F0] font-bold">
+                    <div className="text-xs uppercase tracking-[0.25em] text-[#139BB3] font-bold">
                       Section 11
                     </div>
 
@@ -450,8 +450,8 @@ export default function PrivacyPolicy() {
                   href="mailto:medaorticx@gmail.com"
                   className="group flex items-center gap-4 rounded-2xl bg-white/[0.06] border border-white/10 p-5 hover:bg-white/[0.12] hover:-translate-y-1 transition-all duration-300"
                 >
-                  <div className="w-11 h-11 rounded-xl bg-[#12B5D0]/10 flex items-center justify-center">
-                    <Mail size={19} className="text-[#12B5D0]" />
+                  <div className="w-11 h-11 rounded-xl bg-[#0D859C]/15 flex items-center justify-center">
+                    <Mail size={19} className="text-[#139BB3]" />
                   </div>
 
                   <div>
@@ -469,8 +469,8 @@ export default function PrivacyPolicy() {
                   href="tel:+919791300897"
                   className="group flex items-center gap-4 rounded-2xl bg-white/[0.06] border border-white/10 p-5 hover:bg-white/[0.12] hover:-translate-y-1 transition-all duration-300"
                 >
-                  <div className="w-11 h-11 rounded-xl bg-[#18B99A]/10 flex items-center justify-center">
-                    <Phone size={19} className="text-[#18B99A]" />
+                  <div className="w-11 h-11 rounded-xl bg-[#0A5376]/25 flex items-center justify-center">
+                    <Phone size={19} className="text-[#0D859C]" />
                   </div>
 
                   <div>
@@ -510,14 +510,14 @@ export default function PrivacyPolicy() {
 
             <Link
               to="/terms"
-              className="hover:text-[#12B5D0] transition-colors"
+              className="hover:text-[#0D859C] transition-colors"
             >
               Terms of Use
             </Link>
 
             <Link
               to="/"
-              className="hover:text-[#12B5D0] transition-colors"
+              className="hover:text-[#0D859C] transition-colors"
             >
               Home
             </Link>
@@ -544,8 +544,8 @@ export default function PrivacyPolicy() {
 
         .privacy-grid {
           background-image:
-            linear-gradient(rgba(20,36,61,0.035) 1px, transparent 1px),
-            linear-gradient(90deg, rgba(20,36,61,0.035) 1px, transparent 1px);
+            linear-gradient(rgba(11,37,69,0.035) 1px, transparent 1px),
+            linear-gradient(90deg, rgba(11,37,69,0.035) 1px, transparent 1px);
           background-size: 45px 45px;
           mask-image: linear-gradient(
             to bottom,
@@ -557,7 +557,7 @@ export default function PrivacyPolicy() {
         .privacy-orbit {
           position: absolute;
           border-radius: 9999px;
-          border: 1px solid rgba(18,181,208,0.14);
+          border: 1px solid rgba(13,133,156,0.14);
           pointer-events: none;
         }
 
@@ -574,7 +574,7 @@ export default function PrivacyPolicy() {
           height: 330px;
           right: -80px;
           top: -80px;
-          border-color: rgba(24,185,154,0.16);
+          border-color: rgba(10,83,118,0.16);
           animation: orbitFloat 9s ease-in-out infinite reverse;
         }
 
@@ -583,7 +583,7 @@ export default function PrivacyPolicy() {
           height: 180px;
           right: 80px;
           top: 60px;
-          border-color: rgba(18,181,208,0.2);
+          border-color: rgba(13,133,156,0.2);
           animation: orbitFloat 7s ease-in-out infinite;
         }
 
@@ -630,7 +630,7 @@ export default function PrivacyPolicy() {
         }
 
         .privacy-shield-glow {
-          background: rgba(18,181,208,0.35);
+          background: rgba(13,133,156,0.35);
           filter: blur(22px);
           animation: shieldGlow 3s ease-in-out infinite;
         }
@@ -654,18 +654,18 @@ export default function PrivacyPolicy() {
           padding: 8px 13px;
           border-radius: 999px;
           background: rgba(255,255,255,0.9);
-          border: 1px solid rgba(18,181,208,0.15);
+          border: 1px solid rgba(13,133,156,0.18);
           color: #475569;
           font-size: 12px;
           font-weight: 700;
-          box-shadow: 0 5px 20px rgba(20,36,61,0.05);
+          box-shadow: 0 5px 20px rgba(11,37,69,0.05);
           transition: all 0.3s ease;
         }
 
         .privacy-pill:hover {
           transform: translateY(-3px);
-          border-color: rgba(18,181,208,0.4);
-          box-shadow: 0 10px 25px rgba(18,181,208,0.1);
+          border-color: rgba(13,133,156,0.45);
+          box-shadow: 0 10px 25px rgba(13,133,156,0.12);
         }
 
         /* ==============================
@@ -701,11 +701,11 @@ export default function PrivacyPolicy() {
           background:
             linear-gradient(
               145deg,
-              rgba(20,36,61,0.98),
-              rgba(24,53,75,0.98)
+              rgba(11,37,69,0.98),
+              rgba(10,83,118,0.98)
             );
           box-shadow:
-            0 35px 80px rgba(20,36,61,0.22),
+            0 35px 80px rgba(11,37,69,0.22),
             inset 0 1px rgba(255,255,255,0.12);
           overflow: hidden;
         }
@@ -717,12 +717,12 @@ export default function PrivacyPolicy() {
           background:
             radial-gradient(
               circle at 25% 20%,
-              rgba(18,181,208,0.35),
+              rgba(13,133,156,0.35),
               transparent 30%
             ),
             radial-gradient(
               circle at 80% 80%,
-              rgba(24,185,154,0.28),
+              rgba(19,155,179,0.28),
               transparent 35%
             );
         }
@@ -732,7 +732,7 @@ export default function PrivacyPolicy() {
           width: 270px;
           height: 270px;
           border-radius: 50%;
-          border: 1px solid rgba(141,231,240,0.18);
+          border: 1px solid rgba(228,245,248,0.18);
           animation: visualRing 10s linear infinite;
         }
 
@@ -742,13 +742,13 @@ export default function PrivacyPolicy() {
           position: absolute;
           inset: 25px;
           border-radius: 50%;
-          border: 1px dashed rgba(141,231,240,0.14);
+          border: 1px dashed rgba(228,245,248,0.14);
         }
 
         .privacy-visual-ring::after {
           inset: 60px;
           border-style: solid;
-          border-color: rgba(24,185,154,0.2);
+          border-color: rgba(19,155,179,0.22);
         }
 
         @keyframes visualRing {
@@ -778,13 +778,13 @@ export default function PrivacyPolicy() {
           );
           background: linear-gradient(
             145deg,
-            #12B5D0,
-            #18B99A
+            #0D859C,
+            #139BB3
           );
           display: flex;
           align-items: center;
           justify-content: center;
-          filter: drop-shadow(0 15px 25px rgba(18,181,208,0.3));
+          filter: drop-shadow(0 15px 25px rgba(13,133,156,0.3));
           animation: shieldFloat 4s ease-in-out infinite;
         }
 
@@ -803,8 +803,8 @@ export default function PrivacyPolicy() {
           width: 7px;
           height: 7px;
           border-radius: 50%;
-          background: #8DE7F0;
-          box-shadow: 0 0 15px rgba(141,231,240,0.7);
+          background: #139BB3;
+          box-shadow: 0 0 15px rgba(19,155,179,0.7);
           animation: dotPulse 2.5s ease-in-out infinite;
         }
 
@@ -885,18 +885,18 @@ export default function PrivacyPolicy() {
            CONTENT REVEAL
         ============================== */
 
-.privacy-reveal {
-  opacity: 0;
-  transform: translateY(45px);
-  transition:
-    opacity 0.8s ease,
-    transform 0.8s cubic-bezier(.22, 1, .36, 1);
-}
+        .privacy-reveal {
+          opacity: 0;
+          transform: translateY(45px);
+          transition:
+            opacity 0.8s ease,
+            transform 0.8s cubic-bezier(.22, 1, .36, 1);
+        }
 
-.privacy-visible {
-  opacity: 1 !important;
-  transform: translateY(0) !important;
-}
+        .privacy-visible {
+          opacity: 1 !important;
+          transform: translateY(0) !important;
+        }
 
         .privacy-card {
           position: relative;
@@ -907,7 +907,7 @@ export default function PrivacyPolicy() {
           background: rgba(255,255,255,0.95);
           border: 1px solid #e2e8f0;
           box-shadow:
-            0 10px 30px rgba(20,36,61,0.045);
+            0 10px 30px rgba(11,37,69,0.045);
           transition:
             transform 0.35s ease,
             box-shadow 0.35s ease,
@@ -916,9 +916,9 @@ export default function PrivacyPolicy() {
 
         .privacy-card:hover {
           transform: translateY(-5px);
-          border-color: rgba(18,181,208,0.25);
+          border-color: rgba(13,133,156,0.28);
           box-shadow:
-            0 20px 45px rgba(20,36,61,0.08);
+            0 20px 45px rgba(11,37,69,0.08);
         }
 
         .privacy-card-number {
@@ -928,16 +928,16 @@ export default function PrivacyPolicy() {
           width: 50px;
           height: 50px;
           border-radius: 17px;
-          background: #14243D;
-          border: 4px solid #F6FBFD;
-          color: #8DE7F0;
+          background: #0B2545;
+          border: 4px solid #F1F6FA;
+          color: #E4F5F8;
           display: flex;
           align-items: center;
           justify-content: center;
           font-size: 11px;
           font-weight: 900;
           letter-spacing: .05em;
-          box-shadow: 0 8px 25px rgba(20,36,61,0.16);
+          box-shadow: 0 8px 25px rgba(11,37,69,0.16);
           z-index: 3;
         }
 
@@ -948,8 +948,8 @@ export default function PrivacyPolicy() {
           display: flex;
           align-items: center;
           justify-content: center;
-          background: rgba(18,181,208,0.08);
-          color: #12B5D0;
+          background: rgba(13,133,156,0.10);
+          color: #0D859C;
           flex-shrink: 0;
           transition: transform .35s ease;
         }
@@ -959,7 +959,7 @@ export default function PrivacyPolicy() {
         }
 
         .privacy-content h3 {
-          color: #14243D;
+          color: #0B2545;
           font-size: 1rem;
           font-weight: 800;
           margin-top: 1.5rem;
@@ -988,16 +988,16 @@ export default function PrivacyPolicy() {
           position: relative;
           padding: 13px 16px 13px 42px;
           border-radius: 14px;
-          background: #f8fbfc;
-          border: 1px solid #edf2f4;
+          background: #f1f6fa;
+          border: 1px solid #e2e8f0;
           color: #64748b;
           line-height: 1.65;
           transition: all .3s ease;
         }
 
         .privacy-content li:hover {
-          background: #f1fbfd;
-          border-color: rgba(18,181,208,.18);
+          background: #e4f5f8;
+          border-color: rgba(13,133,156,.22);
           transform: translateX(4px);
         }
 
@@ -1010,7 +1010,7 @@ export default function PrivacyPolicy() {
           width: 18px;
           height: 18px;
           border-radius: 50%;
-          background: linear-gradient(135deg,#12B5D0,#18B99A);
+          background: linear-gradient(135deg,#0B2545,#0D859C);
           color: white;
           font-size: 10px;
           font-weight: 900;
@@ -1077,64 +1077,21 @@ export default function PrivacyPolicy() {
           }
         }
 
-
-        /* =====================================================
-           CONTACT SECTION FIX
-        ===================================================== */
-
-        .privacy-contact {
-          background: #14243D !important;
-          opacity: 1 !important;
-          transform: none !important;
-          position: relative !important;
-          z-index: 10000 !important;
-          isolation: isolate !important;
-        }
-
-        .privacy-contact > .absolute {
-          opacity: 0.30 !important;
-          pointer-events: none !important;
-          z-index: 0 !important;
-        }
-
-        .privacy-contact > .relative {
-          position: relative !important;
-          z-index: 2 !important;
-        }
-
-        .privacy-contact h2 {
-          color: #ffffff !important;
-        }
-
-        .privacy-contact p {
-          color: #cbd5e1 !important;
-        }
-
-        .privacy-contact a {
-          background: rgba(255, 255, 255, 0.06) !important;
-          border-color: rgba(255, 255, 255, 0.10) !important;
-        }
-
-        .privacy-contact a .text-white {
-          color: #ffffff !important;
-        }
-
       `}</style>
 
     </main>
   );
 }
 
-
 /* =========================================================
-   HERO VISUAL
+   PRIVACY VISUAL
 ========================================================= */
 
 function PrivacyVisual() {
   return (
-    <div className="privacy-visual">
+    <div className="privacy-visual hidden lg:flex">
 
-      <div className="privacy-visual-card">
+      <div className="privacy-visual-card flex items-center justify-center">
 
         <div className="privacy-visual-ring" />
 
@@ -1145,46 +1102,18 @@ function PrivacyVisual() {
           <span />
         </div>
 
+        <div className="privacy-visual-shield">
+          <Lock size={44} className="text-white" />
+        </div>
+
         <div className="privacy-mini-card privacy-mini-one">
-          <Fingerprint
-            size={16}
-            className="text-[#8DE7F0]"
-          />
-          Data Protected
+          <Eye size={15} className="text-[#139BB3]" />
+          <span>Data Care</span>
         </div>
 
         <div className="privacy-mini-card privacy-mini-two">
-          <Server
-            size={16}
-            className="text-[#18B99A]"
-          />
-          Secure Storage
-        </div>
-
-        <div className="absolute inset-0 flex items-center justify-center">
-
-          <div className="privacy-visual-shield">
-
-            <ShieldCheck
-              size={60}
-              strokeWidth={1.5}
-              className="text-white"
-            />
-
-          </div>
-
-        </div>
-
-        <div className="absolute bottom-8 left-0 right-0 z-10 text-center">
-
-          <div className="text-white font-bold text-lg">
-            Your Privacy Matters
-          </div>
-
-          <div className="text-slate-400 text-xs mt-1">
-            Secure • Responsible • Transparent
-          </div>
-
+          <Server size={15} className="text-[#139BB3]" />
+          <span>Protected</span>
         </div>
 
       </div>
@@ -1193,9 +1122,8 @@ function PrivacyVisual() {
   );
 }
 
-
 /* =========================================================
-   POLICY CARD
+   SECTION CARD
 ========================================================= */
 
 const AnimatedPolicyCard = React.forwardRef(
@@ -1203,40 +1131,33 @@ const AnimatedPolicyCard = React.forwardRef(
     return (
       <article
         ref={ref}
-        className="privacy-card privacy-reveal"
+        className="privacy-reveal privacy-card"
       >
-
         <div className="privacy-card-number">
           {number}
         </div>
 
-        <div className="flex items-start gap-4 mb-6">
+        <div className="flex items-center gap-4 mb-5">
 
           <div className="privacy-card-icon">
             {icon}
           </div>
 
-          <div>
-            <div className="text-[10px] sm:text-xs font-black tracking-[0.2em] text-[#18B99A] mb-1">
-              SECTION {number}
-            </div>
-
-            <h2 className="text-xl sm:text-2xl font-black text-[#14243D] leading-tight">
-              {title}
-            </h2>
-          </div>
+          <h2 className="text-xl sm:text-2xl font-black text-[#0B2545] tracking-tight">
+            {title}
+          </h2>
 
         </div>
 
         <div className="privacy-content">
           {children}
         </div>
-
       </article>
     );
   }
 );
 
+AnimatedPolicyCard.displayName = "AnimatedPolicyCard";
 
 /* =========================================================
    POLICY LIST
@@ -1245,10 +1166,8 @@ const AnimatedPolicyCard = React.forwardRef(
 function PolicyList({ items }) {
   return (
     <ul>
-      {items.map((item, index) => (
-        <li key={index}>
-          {item}
-        </li>
+      {items.map((item) => (
+        <li key={item}>{item}</li>
       ))}
     </ul>
   );
