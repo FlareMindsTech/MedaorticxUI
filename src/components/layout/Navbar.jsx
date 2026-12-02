@@ -146,7 +146,7 @@ export const Navbar = ({
         isSubpage ||
         isLegalPage ||
         mobileMenuOpen
-          ? 'bg-white/95 backdrop-blur-xl shadow-[0_8px_30px_-8px_rgba(109,77,224,0.12)] border-b border-slate-200/60 py-2 sm:py-2.5'
+          ? 'bg-white/95 backdrop-blur-xl shadow-card border-b border-slate-200/60 py-2 sm:py-2.5'
           : 'bg-white/60 backdrop-blur-md border-b border-white/50 py-2.5 sm:py-3'
       }`}
       role="banner"
@@ -207,7 +207,7 @@ export const Navbar = ({
                 className={`relative px-[10px] py-2 text-[0.88rem] xl:text-[0.92rem] font-semibold transition-all duration-200 rounded-full cursor-pointer border-none flex items-center justify-center no-underline ${
                   isActive
                     ? 'text-indigo bg-white shadow-sm font-bold scale-[1.02]'
-                    : 'text-slate-600 hover:text-indigo hover:bg-white/50'
+                    : 'text-slate-600 hover:text-teal hover:bg-white/50'
                 }`}
               >
                 {link.name}
@@ -220,16 +220,16 @@ export const Navbar = ({
         <div className="flex items-center gap-3">
 
           {/* Desktop Contact */}
-        <a
-  href="#contact"
-  onClick={(event) => {
-    event.preventDefault();
-    handleLinkClick('#contact');
-  }}
-  className="hidden sm:inline-flex items-center justify-center px-5 py-2 sm:px-6 sm:py-2.5 rounded-full font-bold text-xs sm:text-sm text-white bg-gradient-to-r from-[#06B6D4] to-[#10B981] shadow-md hover:shadow-lg hover:opacity-95 hover:-translate-y-0.5 transition-all duration-200 cursor-pointer min-h-[42px] no-underline"
->
-  Contact Us →
-</a>
+          <a
+            href="#contact"
+            onClick={(event) => {
+              event.preventDefault();
+              handleLinkClick('#contact');
+            }}
+            className="hidden sm:inline-flex items-center justify-center px-5 py-2 sm:px-6 sm:py-2.5 rounded-full font-bold text-xs sm:text-sm text-white bg-brand-gradient shadow-md hover:shadow-lg hover:opacity-95 hover:-translate-y-0.5 transition-all duration-200 cursor-pointer min-h-[42px] no-underline"
+          >
+            Contact Us →
+          </a>
 
           {/* Mobile Menu Button */}
           <button
@@ -250,7 +250,7 @@ export const Navbar = ({
               aria-hidden="true"
             >
               <span
-                className={`block w-5 h-0.5 bg-slate-800 transition-all duration-300 ${
+                className={`block w-5 h-0.5 bg-ink transition-all duration-300 ${
                   mobileMenuOpen
                     ? 'rotate-45 translate-y-[8px]'
                     : ''
@@ -258,7 +258,7 @@ export const Navbar = ({
               />
 
               <span
-                className={`block w-5 h-0.5 bg-slate-800 transition-all duration-300 ${
+                className={`block w-5 h-0.5 bg-ink transition-all duration-300 ${
                   mobileMenuOpen
                     ? 'opacity-0'
                     : 'opacity-100'
@@ -266,7 +266,7 @@ export const Navbar = ({
               />
 
               <span
-                className={`block w-5 h-0.5 bg-slate-800 transition-all duration-300 ${
+                className={`block w-5 h-0.5 bg-ink transition-all duration-300 ${
                   mobileMenuOpen
                     ? '-rotate-45 -translate-y-[8px]'
                     : ''
@@ -306,14 +306,14 @@ export const Navbar = ({
                 className={`min-h-[46px] py-2.5 px-4 flex items-center justify-between rounded-xl border transition-all duration-200 cursor-pointer no-underline text-sm sm:text-base font-bold ${
                   isActive
                     ? 'bg-indigo/10 text-indigo border-indigo/20 shadow-sm font-extrabold'
-                    : 'bg-white/80 text-slate-700 border-slate-200/70 hover:bg-white hover:border-indigo/20'
+                    : 'bg-white/80 text-slate-700 border-slate-200/70 hover:bg-white hover:border-teal/30'
                 }`}
               >
                 <span className="flex items-center gap-2">
 
                   {isActive && (
                     <span
-                      className="w-2 h-2 rounded-full bg-[#6d45e5] animate-pulse"
+                      className="w-2 h-2 rounded-full bg-teal animate-pulse"
                       aria-hidden="true"
                     />
                   )}

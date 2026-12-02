@@ -534,8 +534,8 @@ const PulseParticleCanvas = () => {
       radius: Math.random() * 3 + 1,
       color:
         Math.random() > 0.5
-          ? 'rgba(0, 168, 204, 0.4)'
-          : 'rgba(0, 201, 137, 0.4)'
+          ? 'rgba(13, 133, 156, 0.4)'
+          : 'rgba(10, 83, 118, 0.4)'
     }));
 
     const render = () => {
@@ -571,7 +571,7 @@ const PulseParticleCanvas = () => {
             ctx.moveTo(p.x, p.y);
             ctx.lineTo(p2.x, p2.y);
 
-            ctx.strokeStyle = `rgba(0, 168, 204, ${
+            ctx.strokeStyle = `rgba(13, 133, 156, ${
               0.2 * (1 - dist / 120)
             })`;
 
@@ -831,7 +831,7 @@ Thank you.`;
           height: 120px;
           background: linear-gradient(
             180deg,
-            rgba(0,168,204,0.08) 0%,
+            rgba(13,133,156,0.08) 0%,
             transparent 100%
           );
           clip-path: polygon(
@@ -856,7 +856,7 @@ Thank you.`;
 
           <div className="mb-12">
 
-            <div className="w-12 h-12 rounded-xl bg-gradient-to-r from-[#00A8CC] to-[#00C989] text-white flex items-center justify-center text-xl font-bold mx-auto mb-2 shadow-md shadow-[#00A8CC]/20">
+            <div className="w-12 h-12 rounded-xl bg-gradient-to-r from-navy to-teal text-white flex items-center justify-center text-xl font-bold mx-auto mb-2 shadow-md shadow-[#0D859C]/20">
               <Building2 className="w-6 h-6 text-white" />
             </div>
 
@@ -878,7 +878,7 @@ Thank you.`;
                   onClick={() => goTo(idx)}
                   className={`w-full flex flex-col items-center justify-center py-4 px-2 rounded-xl transition-all ${
                     idx === activeIndex
-                      ? 'bg-cyan-50 text-[#00A8CC] font-semibold border border-cyan-100 shadow-2xs'
+                      ? 'bg-teal/10 text-[#0D859C] font-semibold border border-teal/20 shadow-2xs'
                       : 'text-slate-500 hover:bg-slate-50 hover:text-slate-900'
                   }`}
                 >
@@ -893,9 +893,9 @@ Thank you.`;
 
           </nav>
 
-          <div className="mt-8 p-4 bg-slate-900 rounded-xl text-center text-white">
+          <div className="mt-8 p-4 bg-navyDark rounded-xl text-center text-white">
 
-            <p className="text-xs font-semibold text-[#00A8CC] mb-2">
+            <p className="text-xs font-semibold text-[#0D859C] mb-2">
               Need Support?
             </p>
 
@@ -909,7 +909,7 @@ Thank you.`;
                     block: 'center'
                   });
               }}
-              className="w-full bg-gradient-to-r from-[#00A8CC] to-[#00C989] hover:opacity-90 text-white py-2 px-3 rounded-lg text-xs font-semibold transition shadow-sm flex items-center justify-center gap-1"
+              className="w-full bg-gradient-to-r from-navy to-teal hover:opacity-90 text-white py-2 px-3 rounded-lg text-xs font-semibold transition shadow-sm flex items-center justify-center gap-1"
             >
               Contact Us
               <ArrowRight className="w-3.5 h-3.5" />
@@ -933,7 +933,7 @@ Thank you.`;
         >
           <div className="flex items-center justify-between mb-12">
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-xl bg-gradient-to-r from-[#00A8CC] to-[#00C989] text-white flex items-center justify-center text-lg font-bold shadow-md shadow-[#00A8CC]/20">
+              <div className="w-10 h-10 rounded-xl bg-gradient-to-r from-navy to-teal text-white flex items-center justify-center text-lg font-bold shadow-md shadow-[#0D859C]/20">
                 <Building2 className="w-5 h-5 text-white" />
               </div>
               <p className="text-xs font-semibold text-slate-400 uppercase tracking-wider">
@@ -961,7 +961,7 @@ Thank you.`;
                   onClick={() => goTo(idx)}
                   className={`w-full flex items-center gap-3 py-3 px-4 rounded-xl transition-all text-left ${
                     idx === activeIndex
-                      ? 'bg-cyan-50 text-[#00A8CC] font-semibold border border-cyan-100'
+                      ? 'bg-teal/10 text-[#0D859C] font-semibold border border-teal/20'
                       : 'text-slate-600 hover:bg-slate-50 hover:text-slate-900'
                   }`}
                 >
@@ -974,8 +974,8 @@ Thank you.`;
             })}
           </nav>
 
-          <div className="mt-8 p-4 bg-slate-900 rounded-xl text-center text-white">
-            <p className="text-xs font-semibold text-[#00A8CC] mb-2">
+          <div className="mt-8 p-4 bg-navyDark rounded-xl text-center text-white">
+            <p className="text-xs font-semibold text-[#0D859C] mb-2">
               Need Support?
             </p>
 
@@ -990,7 +990,7 @@ Thank you.`;
                     block: 'center'
                   });
               }}
-              className="w-full bg-gradient-to-r from-[#00A8CC] to-[#00C989] hover:opacity-90 text-white py-2 px-3 rounded-lg text-xs font-semibold transition shadow-sm flex items-center justify-center gap-1"
+              className="w-full bg-gradient-to-r from-navy to-teal hover:opacity-90 text-white py-2 px-3 rounded-lg text-xs font-semibold transition shadow-sm flex items-center justify-center gap-1"
             >
               Contact Us
               <ArrowRight className="w-3.5 h-3.5" />
@@ -1025,7 +1025,7 @@ Thank you.`;
                   window.location.href = '/';
                 }
               }}
-              className="text-[#00A8CC] hover:text-[#008ba8] flex items-center gap-1 font-medium bg-transparent border-none cursor-pointer p-0"
+              className="text-[#0D859C] hover:text-[#0A5376] flex items-center gap-1 font-medium bg-transparent border-none cursor-pointer p-0"
             >
               <Home className="w-4 h-4" />
               Home
@@ -1056,9 +1056,9 @@ Thank you.`;
               className="lg:col-span-7 relative z-10"
             >
 
-              <div className="inline-flex items-center gap-2 bg-cyan-50 text-[#00A8CC] px-4 py-2 rounded-full mb-6 border border-cyan-100">
+              <div className="inline-flex items-center gap-2 bg-teal/10 text-[#0D859C] px-4 py-2 rounded-full mb-6 border border-teal/20">
 
-                <Sparkles className="w-3.5 h-3.5 text-[#00A8CC]" />
+                <Sparkles className="w-3.5 h-3.5 text-[#0D859C]" />
 
                 <span className="text-xs font-semibold uppercase tracking-wider">
                   {active.category}
@@ -1079,7 +1079,7 @@ Thank you.`;
                       className="inline-block mr-2"
                     >
                       {isLastTwo ? (
-                        <span className="bg-gradient-to-r from-[#00A8CC] to-[#00C989] bg-clip-text text-transparent">
+                        <span className="bg-gradient-to-r from-navy to-teal bg-clip-text text-transparent">
                           {word}
                         </span>
                       ) : (
@@ -1113,7 +1113,7 @@ Thank you.`;
                         block: 'center'
                       });
                   }}
-                  className="bg-gradient-to-r from-[#00A8CC] to-[#00C989] hover:opacity-95 text-white font-semibold px-8 py-3.5 rounded-xl transition transform hover:scale-105 active:scale-95 shadow-lg shadow-[#00A8CC]/20 flex items-center gap-2"
+                  className="bg-gradient-to-r from-navy to-teal hover:opacity-95 text-white font-semibold px-8 py-3.5 rounded-xl transition transform hover:scale-105 active:scale-95 shadow-lg shadow-[#0D859C]/20 flex items-center gap-2"
                 >
                   {active.ctaLabel}
                   <ArrowRight className="w-4 h-4" />
@@ -1130,7 +1130,7 @@ Thank you.`;
                       key={idx}
                       className="flex items-center gap-2 bg-slate-50 border border-slate-200 px-3 py-2 rounded-lg"
                     >
-                      <Check className="w-4 h-4 text-[#00C989]" />
+                      <Check className="w-4 h-4 text-[#0A5376]" />
 
                       <span className="text-xs font-semibold text-slate-700">
                         {badge}
@@ -1159,7 +1159,7 @@ Thank you.`;
 
                 <div className="absolute bottom-4 left-4 right-4 text-white">
 
-                  <span className="text-[10px] uppercase font-bold tracking-wider px-2.5 py-1 bg-[#00A8CC]/80 backdrop-blur-md rounded-md mb-1 inline-block">
+                  <span className="text-[10px] uppercase font-bold tracking-wider px-2.5 py-1 bg-[#0D859C]/80 backdrop-blur-md rounded-md mb-1 inline-block">
                     Back-End RCM Module
                   </span>
 
@@ -1198,13 +1198,13 @@ Thank you.`;
                     <div
                       key={idx}
                       data-stat
-                      className="bg-gradient-to-br from-white to-slate-50/80 rounded-2xl p-4 border border-slate-200/90 shadow-sm hover:border-cyan-200 transition-all"
+                      className="bg-gradient-to-br from-white to-slate-50/80 rounded-2xl p-4 border border-slate-200/90 shadow-sm hover:border-teal/30 transition-all"
                     >
 
                       <div className="flex items-center justify-between mb-2">
 
-                        <div className="w-8 h-8 rounded-lg bg-cyan-50 flex items-center justify-center">
-                          <StatIcon className="w-4 h-4 text-[#00A8CC]" />
+                        <div className="w-8 h-8 rounded-lg bg-teal/10 flex items-center justify-center">
+                          <StatIcon className="w-4 h-4 text-[#0D859C]" />
                         </div>
 
                         <span className="text-[10px] font-bold text-emerald-600 bg-emerald-50 px-1.5 py-0.5 rounded">
@@ -1240,7 +1240,7 @@ Thank you.`;
 
             <div className="mb-12">
 
-              <h3 className="text-xs font-bold uppercase tracking-wider text-[#00A8CC] mb-2">
+              <h3 className="text-xs font-bold uppercase tracking-wider text-[#0D859C] mb-2">
                 OUR APPROACH
               </h3>
 
@@ -1289,11 +1289,11 @@ Thank you.`;
                     className="text-center"
                   >
 
-                    <div className="bg-slate-50 rounded-2xl p-6 flex flex-col items-center justify-center h-44 hover:bg-cyan-50/50 hover:border-cyan-200 border border-slate-200/80 transition shadow-2xs">
+                    <div className="bg-slate-50 rounded-2xl p-6 flex flex-col items-center justify-center h-44 hover:bg-teal/5 hover:border-teal/30 border border-slate-200/80 transition shadow-2xs">
 
-                      <StepIcon className="w-8 h-8 text-[#00A8CC] mb-3" />
+                      <StepIcon className="w-8 h-8 text-[#0D859C] mb-3" />
 
-                      <span className="text-xs font-bold text-[#00A8CC] bg-cyan-50 px-2.5 py-1 rounded-full mb-2">
+                      <span className="text-xs font-bold text-[#0D859C] bg-teal/10 px-2.5 py-1 rounded-full mb-2">
                         Step {item.step}
                       </span>
 
@@ -1322,7 +1322,7 @@ Thank you.`;
                   className="bg-white rounded-3xl p-8 lg:p-12 border border-slate-200/80 shadow-xs"
                 >
 
-                  <h3 className="text-xs font-bold uppercase tracking-wider text-[#00A8CC] mb-2">
+                  <h3 className="text-xs font-bold uppercase tracking-wider text-[#0D859C] mb-2">
                     SERVICE BREAKDOWN
                   </h3>
 
@@ -1340,10 +1340,10 @@ Thank you.`;
                         <div
                           key={idx}
                           data-service-item
-                          className="flex items-start gap-4 p-4 bg-slate-50 rounded-xl border border-slate-200/60 hover:bg-cyan-50/50 hover:border-cyan-200 transition"
+                          className="flex items-start gap-4 p-4 bg-slate-50 rounded-xl border border-slate-200/60 hover:bg-teal/5 hover:border-teal/30 transition"
                         >
 
-                          <span className="w-6 h-6 rounded-full bg-emerald-100 text-[#00C989] flex items-center justify-center text-xs font-bold flex-shrink-0 mt-0.5">
+                          <span className="w-6 h-6 rounded-full bg-emerald-100 text-[#0A5376] flex items-center justify-center text-xs font-bold flex-shrink-0 mt-0.5">
 
                             <Check className="w-3.5 h-3.5" />
 
@@ -1369,7 +1369,7 @@ Thank you.`;
 
           <section className="mb-20 p-8 lg:p-12 bg-white rounded-3xl border border-slate-200/80 shadow-xs">
 
-            <h3 className="text-xs font-bold uppercase tracking-wider text-[#00A8CC] mb-2">
+            <h3 className="text-xs font-bold uppercase tracking-wider text-[#0D859C] mb-2">
               PERFORMANCE EXCELLENCE
             </h3>
 
@@ -1394,7 +1394,7 @@ Thank you.`;
                     className="flex items-center gap-3 text-sm font-semibold text-slate-800 bg-slate-50 p-4 rounded-xl border border-slate-200/60"
                   >
 
-                    <span className="w-6 h-6 bg-gradient-to-r from-[#00A8CC] to-[#00C989] text-white rounded-full flex items-center justify-center text-xs shadow-2xs flex-shrink-0">
+                    <span className="w-6 h-6 bg-gradient-to-r from-navy to-teal text-white rounded-full flex items-center justify-center text-xs shadow-2xs flex-shrink-0">
 
                       <Check className="w-3.5 h-3.5" />
 
@@ -1419,7 +1419,7 @@ Thank you.`;
 
             <div className="text-center mb-8">
 
-              <span className="text-xs font-bold uppercase tracking-wider text-[#00A8CC] bg-cyan-50 px-3 py-1 rounded-full mb-2 inline-block">
+              <span className="text-xs font-bold uppercase tracking-wider text-[#0D859C] bg-teal/10 px-3 py-1 rounded-full mb-2 inline-block">
                 Quick Inquiry
               </span>
 
@@ -1450,7 +1450,7 @@ Thank you.`;
                     required
                     autoComplete="given-name"
                     placeholder="Enter first name"
-                    className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-2.5 text-sm text-slate-800 focus:outline-none focus:border-[#00A8CC] focus:bg-white transition"
+                    className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-2.5 text-sm text-slate-800 focus:outline-none focus:border-[#0D859C] focus:bg-white transition"
                   />
 
                 </div>
@@ -1469,7 +1469,7 @@ Thank you.`;
                     required
                     autoComplete="family-name"
                     placeholder="Enter last name"
-                    className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-2.5 text-sm text-slate-800 focus:outline-none focus:border-[#00A8CC] focus:bg-white transition"
+                    className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-2.5 text-sm text-slate-800 focus:outline-none focus:border-[#0D859C] focus:bg-white transition"
                   />
 
                 </div>
@@ -1490,7 +1490,7 @@ Thank you.`;
                   required
                   autoComplete="tel"
                   placeholder="Enter mobile number"
-                  className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-2.5 text-sm text-slate-800 focus:outline-none focus:border-[#00A8CC] focus:bg-white transition"
+                  className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-2.5 text-sm text-slate-800 focus:outline-none focus:border-[#0D859C] focus:bg-white transition"
                 />
 
               </div>
@@ -1508,7 +1508,7 @@ Thank you.`;
                   rows="3"
                   required
                   placeholder="How can we help you?"
-                  className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-2.5 text-sm text-slate-800 focus:outline-none focus:border-[#00A8CC] focus:bg-white transition resize-none"
+                  className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-2.5 text-sm text-slate-800 focus:outline-none focus:border-[#0D859C] focus:bg-white transition resize-none"
                 />
 
               </div>
@@ -1517,7 +1517,7 @@ Thank you.`;
 
                 <button
                   type="submit"
-                  className="w-full bg-gradient-to-r from-[#00A8CC] to-[#00C989] hover:opacity-95 text-white font-bold py-3 rounded-xl transition shadow-md shadow-[#00A8CC]/20 text-sm flex items-center justify-center gap-2"
+                  className="w-full bg-gradient-to-r from-navy to-teal hover:opacity-95 text-white font-bold py-3 rounded-xl transition shadow-md shadow-[#0D859C]/20 text-sm flex items-center justify-center gap-2"
                 >
                   Submit Inquiry
                   <ArrowRight className="w-4 h-4" />

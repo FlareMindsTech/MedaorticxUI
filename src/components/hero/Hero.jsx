@@ -101,8 +101,8 @@ const PulseNetworkAnimation = () => {
 
         ctx.beginPath();
         ctx.arc(n1.x, n1.y, n1.radius, 0, Math.PI * 2);
-        ctx.fillStyle = '#06B6D4';
-        ctx.shadowColor = '#06B6D4';
+        ctx.fillStyle = '#0D859C';
+        ctx.shadowColor = '#139BB3';
         ctx.shadowBlur = 8;
         ctx.fill();
         ctx.shadowBlur = 0;
@@ -114,7 +114,7 @@ const PulseNetworkAnimation = () => {
             ctx.beginPath();
             ctx.moveTo(n1.x, n1.y);
             ctx.lineTo(n2.x, n2.y);
-            ctx.strokeStyle = '#0EA5E9';
+            ctx.strokeStyle = '#0A5376';
             ctx.globalAlpha = (1 - dist / 130) * 0.35;
             ctx.lineWidth = 1;
             ctx.stroke();
@@ -122,9 +122,9 @@ const PulseNetworkAnimation = () => {
         }
       }
 
-      // Draw ECG waves
-      drawECGWave(height * 0.45, 0.30, 0.7, '#0EA5E9');
-      drawECGWave(height * 0.58, 0.85, 1.0, '#10B981');
+      // Draw ECG waves (Marine Blue background wave & Cyan-Teal primary wave)
+      drawECGWave(height * 0.45, 0.32, 0.7, '#0A5376');
+      drawECGWave(height * 0.58, 0.90, 1.0, '#0D859C');
 
       animationFrameId = requestAnimationFrame(animate);
     };
@@ -155,7 +155,7 @@ export const Hero = () => {
   };
 
   return (
-    <section className="relative min-h-screen flex flex-col justify-center pt-16 pb-8 overflow-hidden bg-white text-slate-800">
+    <section className="relative min-h-screen flex flex-col justify-center pt-16 pb-8 overflow-hidden bg-white text-[#0B2545]">
       {/* Tightened horizontal padding (px-2 sm:px-4 lg:px-6) */}
       <div className="max-w-[1360px] mx-auto px-2 sm:px-4 lg:px-6 w-full relative z-10">
         
@@ -165,13 +165,13 @@ export const Hero = () => {
           {/* Left Column — Text & Metrics */}
           <div className="lg:col-span-6 space-y-6 text-center lg:text-left">
 
-            <div className="inline-flex items-center gap-2 bg-slate-50 px-4 py-2 rounded-full text-xs sm:text-sm font-semibold text-slate-600 border border-slate-200/80 shadow-sm">
+            <div className="inline-flex items-center gap-2 bg-[#F1F6FA] px-4 py-2 rounded-full text-xs sm:text-sm font-semibold text-[#0A5376] border border-[#0D859C]/25 shadow-sm">
               Welcome to MedAorticX Healthtek
             </div>
 
-            <h1 className="text-[clamp(2.4rem,4.2vw,3.8rem)] font-extrabold leading-[1.12] tracking-tight text-[#0B1E36]">
+            <h1 className="text-[clamp(2.4rem,4.2vw,3.8rem)] font-extrabold leading-[1.12] tracking-tight text-[#0B2545]">
             Empowering Healthcare Through<br className="hidden sm:inline" />
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#003B5C] via-[#06B6D4] to-[#10B981]">
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#0B2545] via-[#0A5376] to-[#0D859C]">
                 {' '}Accurate Coding
               </span>
             </h1>
@@ -183,13 +183,13 @@ export const Hero = () => {
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center lg:justify-start gap-4 pt-2">
               <button
                 onClick={() => scrollTo('services')}
-                className="inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-xl font-semibold text-sm text-white bg-gradient-to-r from-[#06B6D4] to-[#10B981] hover:opacity-95 shadow-md shadow-cyan-500/20 hover:-translate-y-0.5 transition-all cursor-pointer whitespace-nowrap min-h-[48px]"
+                className="inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-xl font-semibold text-sm text-white bg-gradient-to-r from-[#0B2545] via-[#0A5376] to-[#0D859C] hover:opacity-95 shadow-md shadow-[#0B2545]/20 hover:-translate-y-0.5 transition-all cursor-pointer whitespace-nowrap min-h-[48px]"
               >
                 Explore Services →
               </button>
               <button
                 onClick={() => scrollTo('about')}
-                className="inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-xl font-semibold text-sm text-slate-700 bg-white border border-slate-200 hover:bg-slate-50 hover:text-slate-900 shadow-sm hover:-translate-y-0.5 transition-all cursor-pointer whitespace-nowrap min-h-[48px]"
+                className="inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-xl font-semibold text-sm text-[#0B2545] bg-white border border-[#0D859C]/35 hover:bg-[#F1F6FA] hover:border-[#0D859C] shadow-sm hover:-translate-y-0.5 transition-all cursor-pointer whitespace-nowrap min-h-[48px]"
               >
                 About Us →
               </button>
@@ -198,20 +198,20 @@ export const Hero = () => {
             {/* Metrics Lines */}
             <div className="pt-6 border-t border-slate-100">
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
-                <div className="pl-4 border-l-4 border-[#0B1E36] text-left">
-                  <div className="text-2xl font-black text-[#0B1E36]">20%</div>
+                <div className="pl-4 border-l-4 border-[#0B2545] text-left">
+                  <div className="text-2xl font-black text-[#0B2545]">20%</div>
                   <div className="text-[11px] font-bold uppercase tracking-wider text-slate-400 mt-0.5">Reduction</div>
                   <div className="text-xs text-slate-500">In Patient Wait Time</div>
                 </div>
 
-                <div className="pl-4 border-l-4 border-[#06B6D4] text-left">
-                  <div className="text-2xl font-black text-[#0B1E36]">98%</div>
+                <div className="pl-4 border-l-4 border-[#0A5376] text-left">
+                  <div className="text-2xl font-black text-[#0B2545]">98%</div>
                   <div className="text-[11px] font-bold uppercase tracking-wider text-slate-400 mt-0.5">Accuracy</div>
                   <div className="text-xs text-slate-500">Clinical Documentation</div>
                 </div>
 
-                <div className="pl-4 border-l-4 border-[#10B981] text-left">
-                  <div className="text-2xl font-black text-[#0B1E36]">3×</div>
+                <div className="pl-4 border-l-4 border-[#0D859C] text-left">
+                  <div className="text-2xl font-black text-[#0B2545]">3×</div>
                   <div className="text-[11px] font-bold uppercase tracking-wider text-slate-400 mt-0.5">Faster</div>
                   <div className="text-xs text-slate-500">Claims Processing</div>
                 </div>

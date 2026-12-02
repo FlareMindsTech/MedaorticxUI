@@ -29,7 +29,7 @@ export const Footer = ({ onNavigate }) => {
 
   return (
     <footer
-      className="bg-white/95 backdrop-blur-sm border-t border-slate-200/60 py-6 sm:py-8"
+      className="bg-white/95 backdrop-blur-sm border-t border-[#0D859C]/20 py-6 sm:py-8"
       role="contentinfo"
     >
       <div className="max-w-[1360px] mx-auto px-3 sm:px-5 md:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-5 gap-5 md:gap-8 items-start">
@@ -43,7 +43,7 @@ export const Footer = ({ onNavigate }) => {
                 e.preventDefault();
                 handleLinkClick('#home');
               }}
-              className="p-1.5 min-h-[48px] min-w-[48px] rounded-xl bg-white border border-slate-100 shadow-sm inline-flex items-center cursor-pointer"
+              className="p-1.5 min-h-[48px] min-w-[48px] rounded-xl bg-white border border-[#0D859C]/20 shadow-sm inline-flex items-center cursor-pointer"
               aria-label="MedAorticX HealthTek Home"
             >
               <picture>
@@ -75,7 +75,7 @@ export const Footer = ({ onNavigate }) => {
 
             <div className="text-xs text-slate-500">
               Developed by{' '}
-              <span className="font-semibold text-slate-700">
+              <span className="font-semibold text-[#0B2545]">
                 FlareMinds Technology Private Limited
               </span>
             </div>
@@ -87,7 +87,7 @@ export const Footer = ({ onNavigate }) => {
           aria-label="Footer Navigation"
           className="md:col-span-1"
         >
-          <h4 className="font-bold text-ink mb-3 text-xs sm:text-sm uppercase tracking-wider">
+          <h4 className="font-bold text-[#0B2545] mb-3 text-xs sm:text-sm uppercase tracking-wider">
             Navigation
           </h4>
 
@@ -101,7 +101,7 @@ export const Footer = ({ onNavigate }) => {
                       e.preventDefault();
                       handleLinkClick(link.href);
                     }}
-                    className="text-xs sm:text-sm font-medium text-slate-600 hover:text-indigo transition-colors cursor-pointer py-2 px-1 min-h-[40px] inline-flex items-center text-left no-underline"
+                    className="text-xs sm:text-sm font-medium text-slate-600 hover:text-[#0D859C] transition-colors cursor-pointer py-2 px-1 min-h-[40px] inline-flex items-center text-left no-underline"
                   >
                     {link.name}
                   </a>
@@ -118,7 +118,7 @@ export const Footer = ({ onNavigate }) => {
                       e.preventDefault();
                       handleLinkClick(link.href);
                     }}
-                    className="text-xs sm:text-sm font-medium text-slate-600 hover:text-indigo transition-colors cursor-pointer py-2 px-1 min-h-[40px] inline-flex items-center text-left no-underline"
+                    className="text-xs sm:text-sm font-medium text-slate-600 hover:text-[#0D859C] transition-colors cursor-pointer py-2 px-1 min-h-[40px] inline-flex items-center text-left no-underline"
                   >
                     {link.name}
                   </a>
@@ -130,30 +130,37 @@ export const Footer = ({ onNavigate }) => {
 
         {/* Legal */}
         <div>
-          <h4 className="font-bold text-ink mb-3 text-xs sm:text-sm uppercase tracking-wider">
+          <h4 className="font-bold text-[#0B2545] mb-3 text-xs sm:text-sm uppercase tracking-wider">
             Legal
           </h4>
 
           <div className="space-y-2">
             <a
               href="/privacy-policy"
-              className="text-xs sm:text-sm font-medium text-slate-600 hover:text-indigo transition-colors py-2 px-1 min-h-[40px] inline-flex items-center no-underline"
+              className="text-xs sm:text-sm font-medium text-slate-600 hover:text-[#0D859C] transition-colors py-2 px-1 min-h-[40px] inline-flex items-center no-underline"
             >
               Privacy Policy
             </a>
 
             <a
               href="/terms"
-              className="text-xs sm:text-sm font-medium text-slate-600 hover:text-indigo transition-colors py-2 px-1 min-h-[40px] inline-flex items-center no-underline"
+              className="text-xs sm:text-sm font-medium text-slate-600 hover:text-[#0D859C] transition-colors py-2 px-1 min-h-[40px] inline-flex items-center no-underline"
             >
               Terms of Use
+            </a>
+
+            <a
+              href="/refund-policy"
+              className="text-xs sm:text-sm font-medium text-slate-600 hover:text-[#0D859C] transition-colors py-2 px-1 min-h-[40px] inline-flex items-center no-underline"
+            >
+              Refund &amp; Cancellation Policy
             </a>
           </div>
         </div>
 
         {/* Contact & Support */}
         <div>
-          <h4 className="font-bold text-ink mb-3 text-xs sm:text-sm uppercase tracking-wider">
+          <h4 className="font-bold text-[#0B2545] mb-3 text-xs sm:text-sm uppercase tracking-wider">
             Contact & Support
           </h4>
 
@@ -168,7 +175,7 @@ export const Footer = ({ onNavigate }) => {
               ✉️{' '}
               <a
                 href="mailto:medaorticx@gmail.com"
-                className="text-slate-600 hover:text-indigo transition-colors py-1.5 px-1 inline-flex items-center"
+                className="text-slate-600 hover:text-[#0D859C] transition-colors py-1.5 px-1 inline-flex items-center"
               >
                 medaorticx@gmail.com
               </a>
@@ -178,13 +185,13 @@ export const Footer = ({ onNavigate }) => {
               📞{' '}
               <a
                 href="tel:+919791300897"
-                className="text-slate-600 hover:text-indigo transition-colors py-1.5 px-1 inline-flex items-center"
+                className="text-slate-600 hover:text-[#0D859C] transition-colors py-1.5 px-1 inline-flex items-center"
               >
                 +91 97913 00897
               </a>
             </li>
 
-            <li className="pt-2 text-indigo font-bold text-xs">
+            <li className="pt-2 text-[#0A5376] font-bold text-xs">
               24/7 Clinical & Academic Support
             </li>
 

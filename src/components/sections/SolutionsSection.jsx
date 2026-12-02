@@ -99,19 +99,19 @@ export const SolutionsSection = () => {
 
         {/* Section Header */}
         <Reveal className="text-center max-w-3xl mx-auto mb-6 sm:mb-8">
-          <span className="inline-block bg-white/90 backdrop-blur-md px-4 py-1.5 rounded-full text-xs font-bold tracking-widest text-indigo uppercase shadow-btn-ghost mb-2.5 border border-indigo/10">
+          <span className="inline-block bg-bgTop px-4 py-1.5 rounded-full text-xs font-bold tracking-widest text-indigo uppercase shadow-btn-ghost mb-2.5 border border-indigo/15">
             REVENUE CYCLE MANAGEMENT
           </span>
 
-         <h2
-  id="solutions-heading"
-  className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-[#161b3d] mb-2.5 leading-tight"
->
-  Specialized RCM{' '}
-  <span className="bg-gradient-to-r from-[#003B5C] via-[#06B6D4] to-[#10B981] bg-clip-text text-transparent">
-    Services
-  </span>
-</h2>
+          <h2
+            id="solutions-heading"
+            className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-ink mb-2.5 leading-tight"
+          >
+            Specialized RCM{' '}
+            <span className="bg-gradient-to-r from-[#0B2545] via-[#0A5376] to-[#0D859C] bg-clip-text text-transparent">
+              Services
+            </span>
+          </h2>
 
           <p className="text-slate-600 text-sm sm:text-base md:text-lg leading-relaxed">
             Mid-cycle, back-end, and revenue optimization services covering the full healthcare revenue cycle.
@@ -138,7 +138,7 @@ export const SolutionsSection = () => {
               className={`tab-btn-3d px-4 sm:px-6 py-3.5 sm:py-4 rounded-2xl font-bold text-xs sm:text-sm md:text-base min-h-[50px] text-center leading-snug flex items-center justify-center gap-2.5 transition-all cursor-pointer ${
                 activeTab === idx
                   ? 'active text-white'
-                  : 'text-slate-700 hover:text-indigo'
+                  : 'text-ink hover:text-teal'
               }`}
             >
               <sol.icon
@@ -160,7 +160,7 @@ export const SolutionsSection = () => {
           aria-labelledby={`solution-tab-${clientSolutions[activeTab].id}`}
           tabIndex={0}
           key={activeTab}
-          className="w-full max-w-5xl mx-auto rounded-[24px] sm:rounded-[32px] p-5 sm:p-6 md:p-7 border border-slate-200/80 shadow-xl bg-white/90 backdrop-blur-xl grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-6 items-center focus:outline-none focus:ring-2 focus:ring-indigo/40"
+          className="w-full max-w-5xl mx-auto rounded-[24px] sm:rounded-[32px] p-5 sm:p-6 md:p-7 border border-slate-200/80 shadow-xl bg-white/90 backdrop-blur-xl grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-6 items-center focus:outline-none focus:ring-2 focus:ring-teal/40"
           style={{
             animation:
               'fadeSlideUp 0.35s cubic-bezier(0.22,1,0.36,1)'
@@ -176,11 +176,11 @@ export const SolutionsSection = () => {
             </div>
 
             <div>
-              <h3 className="text-xl sm:text-2xl font-extrabold text-slate-900 leading-tight">
+              <h3 className="text-xl sm:text-2xl font-extrabold text-ink leading-tight">
                 {clientSolutions[activeTab].title}
               </h3>
 
-              <div className="inline-block bg-teal/10 text-tealDark px-3.5 py-1 rounded-full text-xs font-bold border border-teal/25 mt-2">
+              <div className="inline-block bg-teal/10 text-marine px-3.5 py-1 rounded-full text-xs font-bold border border-teal/25 mt-2">
                 {clientSolutions[activeTab].stats}
               </div>
             </div>
@@ -192,7 +192,7 @@ export const SolutionsSection = () => {
 
           <div className="lg:col-span-7 space-y-2">
 
-            <h4 className="font-bold text-slate-900 text-xs sm:text-sm uppercase tracking-wider">
+            <h4 className="font-bold text-ink text-xs sm:text-sm uppercase tracking-wider">
               What's Included:
             </h4>
 
@@ -200,7 +200,7 @@ export const SolutionsSection = () => {
               {clientSolutions[activeTab].benefits.map((b, bIdx) => (
                 <div
                   key={bIdx}
-                  className="flex items-start gap-2.5 bg-white/80 backdrop-blur-md p-2.5 sm:p-3 rounded-xl border border-slate-200/70 shadow-sm hover:border-indigo/30 hover:shadow-md hover:-translate-y-0.5 transition-all"
+                  className="flex items-start gap-2.5 bg-white/80 backdrop-blur-md p-2.5 sm:p-3 rounded-xl border border-slate-200/70 shadow-sm hover:border-teal/35 hover:shadow-md hover:-translate-y-0.5 transition-all"
                 >
                   <span
                     className="w-5 h-5 sm:w-6 sm:h-6 rounded-lg bg-brand-gradient text-white flex items-center justify-center text-xs font-bold shrink-0 mt-0.5 shadow-sm"
@@ -219,7 +219,7 @@ export const SolutionsSection = () => {
             {/* View All — links to the category page */}
             <Link
               to={clientSolutions[activeTab].path}
-              className="inline-flex items-center gap-1.5 font-bold text-sm text-indigo hover:text-indigo/80 transition-colors pt-1"
+              className="inline-flex items-center gap-1.5 font-bold text-sm text-marine hover:text-teal transition-colors pt-1"
             >
               View All
               <span aria-hidden="true">→</span>
