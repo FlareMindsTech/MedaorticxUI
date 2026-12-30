@@ -47,16 +47,16 @@ export const Footer = ({ onNavigate }) => {
               aria-label="MedAorticX HealthTek Home"
             >
               <picture>
-                <source srcSet="/logo-footer.webp" type="image/webp" />
+                <source srcSet="/logo-footer.webp?v=2" type="image/webp" />
 
                 <img
-                  src="/logo-nav.png"
+                  src="/logo-nav.png?v=2"
                   alt="MedAorticX HealthTek Logo"
-                  width="160"
-                  height="48"
+                  width="248"
+                  height="36"
                   loading="lazy"
                   decoding="async"
-                  style={{ aspectRatio: '160/48' }}
+                  style={{ aspectRatio: '520/76' }}
                   className="h-8 sm:h-9 w-auto object-contain"
                 />
               </picture>

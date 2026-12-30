@@ -164,22 +164,40 @@ export const Navbar = ({
           aria-label="MedAorticX HealthTek Homepage"
         >
           <div className="px-3 sm:px-4 py-1.5 sm:py-2 rounded-2xl bg-white/90 backdrop-blur-md border border-slate-200/70 shadow-sm group-hover:shadow-md group-hover:-translate-y-0.5 transition-all duration-200 flex items-center justify-center">
-            <picture>
+            <picture className="sm:hidden">
               <source
-                srcSet="/logo-nav.webp"
+                srcSet="/logo-mobile.webp"
+                type="image/webp"
+              />
+              <img
+                src="/logo-mobile.png"
+                alt="MedAorticX HealthTek Logo"
+                width="55"
+                height="32"
+                loading="eager"
+                fetchPriority="high"
+                decoding="async"
+                style={{ aspectRatio: '280/164' }}
+                className="h-8 w-auto object-contain transition-transform duration-200"
+              />
+            </picture>
+
+            <picture className="hidden sm:block">
+              <source
+                srcSet="/logo-nav.webp?v=2"
                 type="image/webp"
               />
 
               <img
-                src="/logo-nav.png"
+                src="/logo-nav.png?v=2"
                 alt="MedAorticX HealthTek Logo"
-                width="180"
-                height="54"
+                width="248"
+                height="36"
                 loading="eager"
                 fetchPriority="high"
                 decoding="async"
-                style={{ aspectRatio: '180/54' }}
-                className="h-7 sm:h-8 md:h-9 w-auto object-contain transition-transform duration-200"
+                style={{ aspectRatio: '1200/175' }}
+                className="h-8 md:h-9 w-auto object-contain transition-transform duration-200"
               />
             </picture>
           </div>
